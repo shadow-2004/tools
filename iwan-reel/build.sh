@@ -21,6 +21,12 @@ elif [ -f out/voice/alignment.json ]; then
 else
   rm -f out/warp.json out/warp.js out/iwan-mix.wav
 fi
+if [ "$VOICE_MODE" = dialogue ] && [ -f out/warp.json ] && [ -f out/voice/speakers.json ]; then
+  python3 cast.py                            # on-screen characters: who is on stage + lip-sync -> out/cast.js
+  node render.cjs cues                       # again, now with the character entrance sounds
+else
+  rm -f out/cast.js
+fi
 python3 audio.py                             # out/iwan-music-sfx.wav (+ out/iwan-mix.wav with the voice)
 FRAMES_DIR="$FR" node render.cjs frames 3    # 1080x1920 @ 30 fps
 node render.cjs cover 1.6                    # out/cover.jpg

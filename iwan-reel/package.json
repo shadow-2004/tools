@@ -1,0 +1,12 @@
+{
+  "name": "iwan-reel",
+  "private": true,
+  "description": "IWAN Instagram reel: 3D characters bundle",
+  "scripts": {
+    "build:3d": "esbuild cast3d.js --bundle --format=iife --minify --target=chrome110 --outfile=vendor/cast3d.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "three": "^0.170.0"
+  }
+}

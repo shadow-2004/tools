@@ -6,3 +6,5 @@ out/voice/voice.wav
 out/voice/sample-*.mp3
 out/voice/design-*.mp3
 __pycache__/
+node_modules/
+out/iwan-reel-2d.mp4

@@ -174,6 +174,9 @@ html,body{background:#05060c;overflow:hidden;height:100%}
 </div>
 
 <script src="out/warp.js"></script>
+<script src="out/cast.js"></script>
+<script src="vendor/cast3d.js"></script>
+<script src="characters.js"></script>
 <script>
 'use strict';
 const W=1080,H=1920,FPS=30,DUR=44;
@@ -221,6 +224,7 @@ const DEF_E={none:'linear',rise:'outExpo',pop:'outBack',slam:'outExpo',fade:'out
 const DEF_OE={none:'linear',fade:'linear',up:'inCubic',zoom:'inCubic',shrink:'inCubic'};
 
 const stage=$('#stage'),cam=$('#camera');
+const CL=window.CastLayer?window.CastLayer.build(stage,$('#vignette')):null;
 const items=[],customs=[],afterLayout=[],CUES=[],bursts=[],flashes=[],shakes=[],WORDS=[];
 const say=(text,t)=>WORDS.push({text,t:+t.toFixed(3)});
 function cue(t,type,extra){CUES.push(Object.assign({t:+t.toFixed(3),type},extra||{}));}
@@ -457,6 +461,11 @@ function buildLogo(parent,t0,o={}){
   cue(42.95,'shimmer');
 }
 
+/* character entrances (output time -> animation time, so audio.py can warp them back) */
+const WA=window.WARP?window.WARP.anchors:null;
+const T2A=T=>{if(!WA)return T;for(let i=1;i<WA.length;i++)if(T<=WA[i][1]){const[t0,v0]=WA[i-1],[t1,v1]=WA[i];return t0+(t1-t0)*(T-v0)/(v1-v0);}return WA[WA.length-1][0]+(T-WA[WA.length-1][1]);};
+if(CL&&WA)for(const [T,ty] of CL.cues())cue(T2A(T),ty);
+
 /* transitions */
 [3.92,9.98,16.98,26.98,36.98].forEach(t=>cue(t,'whoosh'));
 [2.06,5.72,7.85,13.92,19.22,21.75,23.75,31.58,34.08,38.92,40.75].forEach(t=>cue(t,'swish'));
@@ -525,8 +534,10 @@ function moodAt(t){let k=0;while(k<MOOD.length-2&&t>MOOD[k+1][0])k++;const A=MOO
 function bgUpdate(t){const m=moodAt(t),wob=Math.sin(t*.7)*40;
   bg.style.background=`radial-gradient(${m.ar|0}px ${m.ar|0}px at ${(m.ax+wob)|0}px ${m.ay|0}px,rgba(${m.ac},${m.aa.toFixed(3)}),transparent 70%),radial-gradient(${m.br|0}px ${m.br|0}px at ${(m.bx-wob)|0}px ${m.by|0}px,rgba(${m.bc},${m.ba.toFixed(3)}),transparent 70%),linear-gradient(180deg,#05071A 0%,#0A0E26 55%,#060816 100%)`;
   pat.style.backgroundPosition=`${(t*7).toFixed(1)}px ${(-t*11).toFixed(1)}px`;pat.style.rotate=(t*.15).toFixed(3)+'deg';}
-function camera(t){let x=0,y=0,f=0;for(const s of shakes){const dt=t-s.t;if(dt<0||dt>.8)continue;const a=s.a*Math.exp(-dt*7);x+=a*Math.sin(dt*85+s.t);y+=a*Math.cos(dt*71+s.t*2);}
-  cam.style.translate=`${x.toFixed(2)}px ${y.toFixed(2)}px`;for(const s of flashes){const dt=t-s.t;if(dt<-.04||dt>.8)continue;f+=dt<0?s.a*(1+dt/.04):s.a*Math.exp(-dt*9);}flash.style.opacity=clamp(f).toFixed(3);}
+// with characters on stage the graphics shrink into the upper part of the frame
+function camera(t,T){let x=0,y=0,f=0;
+  const [z,zy]=CL&&T!=null?CL.zoom(T):[1,0];cam.style.transformOrigin='540px 0px';cam.style.scale=z.toFixed(4);for(const s of shakes){const dt=t-s.t;if(dt<0||dt>.8)continue;const a=s.a*Math.exp(-dt*7);x+=a*Math.sin(dt*85+s.t);y+=a*Math.cos(dt*71+s.t*2);}
+  cam.style.translate=`${x.toFixed(2)}px ${(y+zy).toFixed(2)}px`;for(const s of flashes){const dt=t-s.t;if(dt<-.04||dt>.8)continue;f+=dt<0?s.a*(1+dt/.04):s.a*Math.exp(-dt*9);}flash.style.opacity=clamp(f).toFixed(3);}
 
 /* ======================= engine ======================= */
 function compute(it,t){
@@ -545,16 +556,17 @@ function apply(it,st){
   const o=clamp(st.o).toFixed(3);if(o!==it._o){e.style.opacity=o;it._o=o;}
   const f=st.b>.25?`blur(${st.b.toFixed(1)}px)`:'none';if(f!==it._f){e.style.filter=f;it._f=f;}
 }
-function render(t){
+function render(t,T){
   for(const it of items)apply(it,compute(it,t));
   for(const f of customs)f(t);
   g.clearRect(0,0,W,H);if(t>31.5&&t<37.1)drawDots(t);drawBursts(t);
-  bgUpdate(t);camera(t);drawGrain(t);
+  bgUpdate(t);camera(t,T);drawGrain(t);
+  if(CL)CL.update(T??t);
 }
 function absPos(e){let x=0,y=0,n=e;while(n&&n!==stage){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent;}return{x:x+e.offsetWidth/2,y:y+e.offsetHeight/2};}
 
 window.DUR=DUR;window.FPS=FPS;window.CUES=CUES.sort((a,b)=>a.t-b.t);window.WORDS=WORDS.sort((a,b)=>a.t-b.t);
-window.renderFrame=t=>render(t);
+window.renderFrame=(t,T)=>render(t,T);
 (async()=>{
   await Promise.all([...document.fonts].map(f=>f.load().catch(()=>{})));
   await document.fonts.ready;
@@ -573,7 +585,7 @@ window.renderFrame=t=>render(t);
   const toAnim=T=>{for(let i=1;i<A.length;i++)if(T<=A[i][1]){const[t0,v0]=A[i-1],[t1,v1]=A[i];return t0+(t1-t0)*(T-v0)/(v1-v0);}return A[A.length-1][0]+(T-A[A.length-1][1]);};
   sc.max=PD;
   const au=new Audio(WP?'out/iwan-mix.wav':'out/iwan-music-sfx.wav');let playing=false,t0=0,start=0;
-  const show=T=>{render(toAnim(T));sc.value=T;tl.textContent=T.toFixed(2)+'s';};
+  const show=T=>{render(toAnim(T),T);sc.value=T;tl.textContent=T.toFixed(2)+'s';};
   const loop=()=>{if(!playing)return;let t=(performance.now()-start)/1000+t0;if(t>=PD){t=PD;playing=false;pp.textContent='▶';au.pause();}show(t);requestAnimationFrame(loop);};
   pp.onclick=()=>{playing=!playing;pp.textContent=playing?'❚❚':'▶';if(playing){t0=+sc.value>=PD?0:+sc.value;start=performance.now();au.currentTime=t0;au.play().catch(()=>{});loop();}else au.pause();};
   sc.oninput=()=>{playing=false;pp.textContent='▶';au.pause();show(+sc.value);};

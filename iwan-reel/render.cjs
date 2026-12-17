@@ -31,7 +31,7 @@ async function openPage(browser) {
   const ctx = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   page.on('pageerror', e => console.error('PAGE ERROR:', e.message));
-  page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.error('console:', m.text()); });
+  page.on('console', m => { if ((m.type() === 'error' || m.type() === 'warning') && !m.text().includes('GL Driver Message')) console.error('console:', m.text()); });
   await page.goto(URL);
   await page.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
   return page;
@@ -40,7 +40,8 @@ async function openPage(browser) {
 async function main() {
   const [mode = 'frames', arg] = process.argv.slice(2);
   fs.mkdirSync(OUT, { recursive: true });
-  const browser = await chromium.launch();
+  // WebGL (3D characters) runs on SwiftShader in headless Chromium
+  const browser = await chromium.launch({ args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] });
   const page = await openPage(browser);
   const { dur, fps, cues, words } = await page.evaluate(() => ({ dur: window.DUR, fps: window.FPS, cues: window.CUES, words: window.WORDS }));
 
@@ -50,12 +51,14 @@ async function main() {
   } else if (mode === 'stills') {
     const dir = path.join(OUT, 'stills');
     fs.mkdirSync(dir, { recursive: true });
+    const warp = loadWarp(dur);   // stills and cover take output (voice) time
     for (const t of (arg || '1').split(',').map(Number)) {
-      await page.evaluate(t => window.renderFrame(t), t);
+      await page.evaluate(([a, T]) => window.renderFrame(a, T), [warp.toAnim(t), t]);
       await page.screenshot({ path: path.join(dir, `still-${t.toFixed(2)}.png`) });
     }
   } else if (mode === 'cover') {
-    await page.evaluate(t => window.renderFrame(t), Number(arg || 1.6));
+    const warp = loadWarp(dur), T = Number(arg || 1.6);
+    await page.evaluate(([a, T]) => window.renderFrame(a, T), [warp.toAnim(T), T]);
     await page.screenshot({ path: path.join(OUT, 'cover.jpg'), type: 'jpeg', quality: 95 });
   } else {
     fs.writeFileSync(path.join(OUT, 'cues.json'), JSON.stringify({ dur, fps, cues, words }, null, 1));
@@ -70,7 +73,7 @@ async function main() {
     const t0 = Date.now();
     await Promise.all(pages.map(async (p, w) => {
       for (let f = w; f < total; f += workers) {
-        await p.evaluate(t => window.renderFrame(t), warp.toAnim(f / fps));
+        await p.evaluate(([a, T]) => window.renderFrame(a, T), [warp.toAnim(f / fps), f / fps]);
         await p.screenshot({ path: path.join(dir, `f${String(f).padStart(5, '0')}.jpg`), type: 'jpeg', quality: 95 });
         if (++done % 60 === 0) console.log(`${done}/${total} frames  (${((Date.now() - t0) / 1000).toFixed(0)}s)`);
       }
