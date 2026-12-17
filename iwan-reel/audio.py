@@ -16,7 +16,22 @@ SR = 48000
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, "out")
 cfg = json.load(open(os.path.join(OUT, "cues.json")))
-DUR = cfg["dur"]
+# Optional time warp from sync.py (voiceover-driven timing). Without it, animation time = output time.
+WARP_PATH = os.path.join(OUT, "warp.json")
+if os.path.exists(WARP_PATH):
+    _w = json.load(open(WARP_PATH))
+    _td, _tv = np.array(_w["anchors"]).T
+    DUR = _w["dur"]
+else:
+    _td, _tv = np.array([0.0, cfg["dur"]]), np.array([0.0, cfg["dur"]])
+    DUR = cfg["dur"]
+
+
+def W(t):
+    """Animation time -> output time."""
+    return float(np.interp(t, _td, _tv, right=_tv[-1] + (t - _td[-1])))
+
+
 N = int(DUR * SR)
 rng = np.random.default_rng(2026)
 
@@ -248,26 +263,27 @@ def sparkle(d=1.2, n=26, seed=1):
 
 # ---------------------------------------------------------------- MUSIC
 BEAT = 0.6
-DROP = 17.97
+DROP = W(17.97)
 BAR = BEAT * 4
 
 # A) tension 0 -> DROP
-place(music, 0, pad_voice([45, 52, 57, 59, 60], 14.9, 700, 0.42, attack=0.05, release=0.5), rev=0.35)
-t = ts(14.9)
-drone = (np.sin(2 * np.pi * 55 * t) * 0.5 + filt(saw(110, t), "low", 300) * 0.35) * np.minimum(1, t / 0.02) * np.minimum(1, (14.9 - t) / 0.4).clip(0)
+A_END = W(14.9)
+place(music, 0, pad_voice([45, 52, 57, 59, 60], A_END, 700, 0.42, attack=0.05, release=0.5), rev=0.35)
+t = ts(A_END)
+drone = (np.sin(2 * np.pi * 55 * t) * 0.5 + filt(saw(110, t), "low", 300) * 0.35) * np.minimum(1, t / 0.02) * np.minimum(1, (A_END - t) / 0.4).clip(0)
 place(music, 0, drone, 0.55)
 # warm swell when "تجربة" hits, then lift through the riser
-place(music, 14.58, pad_voice([41, 48, 53, 57, 64], 1.6, 1400, 0.42, attack=0.02, release=0.5), rev=0.5)
-place(music, 16.05, pad_voice([43, 50, 55, 60, 62], 1.95, 900, 0.40, attack=0.6, release=0.05, cutoff_end=3200), rev=0.4)
+place(music, W(14.58), pad_voice([41, 48, 53, 57, 64], W(16.18) - W(14.58), 1400, 0.42, attack=0.02, release=0.5), rev=0.5)
+place(music, W(16.05), pad_voice([43, 50, 55, 60, 62], DROP - W(16.05) + 0.03, 900, 0.40, attack=0.6, release=0.05, cutoff_end=3200), rev=0.4)
 # heartbeat pulse while the question is asked (4.05 -> 9.5)
-k = 4.05
-while k < 9.5:
+k = W(4.05)
+while k < W(9.5):
     place(music, k, kick(0.36, f0=90, f1=40, decay=0.25))
     place(music, k + 0.2, kick(0.20, f0=80, f1=40, decay=0.2))
     k += 1.2
 # clock ticking through "ساعات فيديو، امتحان، شهادة" (10.05 -> 14.4)
-k, i = 10.1, 0
-while k < 14.4:
+k, i = W(10.1), 0
+while k < W(14.4):
     s = filt(noise(0.02), "band", [2500, 6500]) * env_exp(0.02, 0.004, 0.0003)
     s += bell(96 if i % 2 == 0 else 91, 0.05, 0.25)[: len(s)]
     place(music, k, s, 0.55, pan=-0.25 if i % 2 else 0.25)
@@ -280,7 +296,7 @@ PROG = [("C", [48, 52, 55, 60, 64], 36, [72, 76, 79, 84]),
         ("Am", [45, 52, 57, 60, 64], 45, [69, 72, 76, 81]),
         ("F", [45, 48, 53, 57, 60], 41, [69, 72, 77, 81])]
 ARP = [0, 1, 2, 3, 2, 1, 2, 3]
-END_B = 36.98
+END_B = W(36.98)
 kicks = []
 bar = 0
 tb = DROP
@@ -314,18 +330,18 @@ while tb < END_B - 0.05:
     bar += 1
 
 # C) breakdown 36.98 -> 41.52 (pads + soft arp, no drums)
-place(music, 36.98, pad_voice([45, 52, 57, 60, 64], 1.9, 1500, 0.34, attack=0.1, release=0.4), rev=0.5)
-place(music, 38.95, pad_voice([41, 48, 53, 57, 60], 1.85, 1500, 0.34, attack=0.2, release=0.3), rev=0.5)
-place(music, 40.25, pad_voice([43, 50, 55, 59, 62], 1.27, 1200, 0.32, attack=0.3, release=0.02, cutoff_end=4000), rev=0.4)
-for j in range(14):
-    tn = 36.98 + j * 0.3
-    if tn > 41.3:
+C1, C2, C3, FIN = W(36.98), W(38.95), W(40.25), W(41.52)
+place(music, C1, pad_voice([45, 52, 57, 60, 64], C2 - C1 + 0.05, 1500, 0.34, attack=0.1, release=0.4), rev=0.5)
+place(music, C2, pad_voice([41, 48, 53, 57, 60], C3 - C2 + 0.05, 1500, 0.34, attack=0.2, release=0.3), rev=0.5)
+place(music, C3, pad_voice([43, 50, 55, 59, 62], FIN - C3 + 0.02, 1200, 0.32, attack=0.3, release=0.02, cutoff_end=4000), rev=0.4)
+for j in range(40):
+    tn = C1 + j * 0.3
+    if tn > FIN - 0.22:
         break
-    arp = [69, 72, 76, 81] if tn < 38.95 else ([69, 72, 77, 81] if tn < 40.25 else [71, 74, 79, 83])
+    arp = [69, 72, 76, 81] if tn < C2 else ([69, 72, 77, 81] if tn < C3 else [71, 74, 79, 83])
     place(music, tn, pluck(arp[ARP[j % 8]], 0.7, 0.14, 0.5), pan=0.4 if j % 2 else -0.4, rev=0.7)
 
 # D) final stinger 41.52 -> end
-FIN = 41.52
 place(music, FIN, pad_voice([36, 48, 55, 60, 62, 64, 67], DUR - FIN, 2600, 0.42, attack=0.01, release=1.4), rev=0.6)
 for m, dt in ((72, 0), (76, 0.02), (79, 0.04), (84, 0.06), (88, 0.08)):
     place(music, FIN + dt, bell(m, DUR - FIN, 0.12), pan=(m - 80) / 12, rev=0.8)
@@ -344,7 +360,7 @@ music *= duck
 TAG_NOTES = [76, 79, 84]
 tag_i = 0
 for c in cfg["cues"]:
-    t0, ty = c["t"], c["type"]
+    t0, ty = W(c["t"]), c["type"]
     if ty == "boom":
         place(sfx, t0, sub_boom(2.0), 0.9)
         place(sfx, t0, snap(0.3, 900), 0.5, rev=0.4)
@@ -361,7 +377,7 @@ for c in cfg["cues"]:
     elif ty == "swish":
         place(sfx, t0 - 0.12, whoosh(0.3, 800, 7000), 0.22)
     elif ty == "riser":
-        d = c["end"] - t0
+        d = W(c["end"]) - t0
         place(sfx, t0, riser(d), 0.32, rev=0.3)
     elif ty == "pop":
         tb_ = ts(0.09)
@@ -417,23 +433,67 @@ def make_ir(rt60=2.3, d=3.0, pre=0.025):
 
 ir = make_ir()
 wet = np.vstack([fftconvolve(send[0], ir[0])[:N], fftconvolve(send[1], ir[1])[:N]])
-mix = music * 0.9 + sfx * 1.0 + wet * 0.55
+bed = music * 0.9 + sfx * 1.0 + wet * 0.55
+bed = np.vstack([filt(bed[0], "high", 28), filt(bed[1], "high", 28)])
 
-# gentle glue: high-pass rumble, soft-knee limiter, fade tail
-mix = np.vstack([filt(mix[0], "high", 28), filt(mix[1], "high", 28)])
-peak = np.max(np.abs(mix))
-mix = mix / peak * 1.6
-mix = np.tanh(mix) / np.tanh(1.6)
-tail = int(0.6 * SR)
-mix[:, -tail:] *= np.linspace(1, 0, tail) ** 1.5
-mix *= 0.89 / np.max(np.abs(mix))
-
-pcm = (mix.T * 32767).astype("<i2")
 import wave
 
-with wave.open(os.path.join(OUT, "iwan-music-sfx.wav"), "wb") as w:
-    w.setnchannels(2)
-    w.setsampwidth(2)
-    w.setframerate(SR)
-    w.writeframes(pcm.tobytes())
-print("wrote out/iwan-music-sfx.wav", f"{DUR:.2f}s")
+import pyloudnorm as pyln
+
+meter = pyln.Meter(SR)
+
+
+def master(x, lufs=-14.0, ceiling=0.84):
+    """Loudness-normalise, then soft-limit peaks under the ceiling (~ -1.5 dBFS)."""
+    g = 10 ** ((lufs - meter.integrated_loudness(x.T)) / 20)
+    x = x * g
+    k = np.abs(x) > 0.6
+    x[k] = np.sign(x[k]) * (0.6 + (ceiling - 0.6) * np.tanh((np.abs(x[k]) - 0.6) / (ceiling - 0.6)))
+    tail = int(0.6 * SR)
+    x[:, -tail:] *= np.linspace(1, 0, tail) ** 1.5
+    return x
+
+
+def write(name, x):
+    pcm = (np.clip(x, -1, 1).T * 32767).astype("<i2")
+    with wave.open(os.path.join(OUT, name), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes(pcm.tobytes())
+    print(f"wrote out/{name}  {x.shape[1] / SR:.2f}s  {meter.integrated_loudness(x.T):.1f} LUFS")
+
+
+write("iwan-music-sfx.wav", master(bed.copy()))
+
+VOICE = os.path.join(OUT, "voice", "voice.wav")
+if os.path.exists(VOICE):
+    with wave.open(VOICE) as w:
+        v = np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(float).reshape(-1, 2).T / 32768
+    v = v.mean(axis=0)[:N]
+    v = np.pad(v, (0, N - len(v)))
+    # voice chain: rumble cut, gentle presence lift, RMS compressor, a touch of room
+    v = filt(v, "high", 85)
+    b, a = (lambda A, w0, al: (np.array([1 + al * A, -2 * np.cos(w0), 1 - al * A]) / (1 + al / A),
+                               np.array([1 + al / A, -2 * np.cos(w0), 1 - al / A]) / (1 + al / A)))(
+        10 ** (2.5 / 40), 2 * np.pi * 4200 / SR, np.sin(2 * np.pi * 4200 / SR) / 2)
+    v = lfilter(b, a, v)
+    env = np.sqrt(lfilter([1 - np.exp(-1 / (0.02 * SR))], [1, -np.exp(-1 / (0.02 * SR))], v ** 2)) + 1e-9
+    thr = 10 ** (-24 / 20) * np.max(np.abs(v))
+    gain = np.where(env > thr, (env / thr) ** (1 / 3.0 - 1), 1.0)
+    gain = lfilter([1 - np.exp(-1 / (0.01 * SR))], [1, -np.exp(-1 / (0.01 * SR))], gain)
+    v = v * gain
+    vroom = fftconvolve(v, ir[0] * 0.5 + ir[1] * 0.5)[:N] * 0.05
+    vs = np.vstack([v + vroom, v + vroom])
+    # duck the bed while the voice talks (~ -8 dB music, ~ -4 dB effects)
+    venv = np.sqrt(lfilter([1 - np.exp(-1 / (0.12 * SR))], [1, -np.exp(-1 / (0.12 * SR))], v ** 2))
+    venv = np.clip(venv / (np.percentile(venv[venv > 1e-4], 70) + 1e-9), 0, 1)
+    music_d = music * (1 - 0.6 * venv)
+    sfx_d = sfx * (1 - 0.35 * venv)
+    bed_d = music_d * 0.9 + sfx_d + wet * (1 - 0.5 * venv) * 0.55
+    bed_d = np.vstack([filt(bed_d[0], "high", 28), filt(bed_d[1], "high", 28)])
+    # balance: voice sits ~9 LU above the ducked bed
+    lv = meter.integrated_loudness(vs.T)
+    lb = meter.integrated_loudness(bed_d.T)
+    mix = vs * 10 ** ((-16 - lv) / 20) + bed_d * 10 ** ((-25 - lb) / 20)
+    write("iwan-mix.wav", master(mix))

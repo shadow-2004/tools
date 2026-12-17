@@ -173,6 +173,7 @@ html,body{background:#05060c;overflow:hidden;height:100%}
   <canvas class="layer" id="grain" width="1080" height="1920"></canvas>
 </div>
 
+<script src="out/warp.js"></script>
 <script>
 'use strict';
 const W=1080,H=1920,FPS=30,DUR=44;
@@ -220,7 +221,8 @@ const DEF_E={none:'linear',rise:'outExpo',pop:'outBack',slam:'outExpo',fade:'out
 const DEF_OE={none:'linear',fade:'linear',up:'inCubic',zoom:'inCubic',shrink:'inCubic'};
 
 const stage=$('#stage'),cam=$('#camera');
-const items=[],customs=[],afterLayout=[],CUES=[],bursts=[],flashes=[],shakes=[];
+const items=[],customs=[],afterLayout=[],CUES=[],bursts=[],flashes=[],shakes=[],WORDS=[];
+const say=(text,t)=>WORDS.push({text,t:+t.toFixed(3)});
 function cue(t,type,extra){CUES.push(Object.assign({t:+t.toFixed(3),type},extra||{}));}
 
 function el(tag,cls,parent,o={}){const e=document.createElement(tag);if(cls)e.className=cls;if(o.text!=null)e.textContent=o.text;if(o.html!=null)e.innerHTML=o.html;if(o.style)e.style.cssText+=o.style;if(o.id)e.id=o.id;if(parent)parent.appendChild(e);return e;}
@@ -235,7 +237,7 @@ function grp(s,o={}){const g=el('div','grp',s,{style:o.style||''});anim(g,{in:o.
 function line(p,cls,words,o={}){
   const l=el('div','line '+cls,p,{style:o.style||''});if(o.id)l.id=o.id;
   for(const [txt,t,opt={}] of words){
-    const s=el('span','w'+(opt.c?' '+opt.c:''),l,{text:txt});if(opt.id)s.id=opt.id;
+    const s=el('span','w'+(opt.c?' '+opt.c:''),l,{text:txt});if(opt.id)s.id=opt.id;say(txt,t);
     anim(s,{in:t,a:opt.a||'rise',d:opt.d||(opt.a==='slam'?.45:.5),sfx:opt.sfx,e:opt.e});
   }
   return l;
@@ -330,7 +332,7 @@ customs.push(t=>{
   line(a,'m',[['وليش',10.12],['التعليم',10.3],['صار',10.52],['أحياناً',10.68]]);
   line(a,'m dim',[['عبارة',10.92],['عن...',11.08]]);
   const row=el('div','uirow',a);
-  const card=(t,label,inner)=>{const c=el('div','ui',row);anim(c,{in:t,a:'pop',d:.5,sfx:'pop'});el('div','ui-box',c,{html:inner});el('div','ui-lbl',c,{text:label});return c;};
+  const card=(t,label,inner)=>{say(label,t);const c=el('div','ui',row);anim(c,{in:t,a:'pop',d:.5,sfx:'pop'});el('div','ui-box',c,{html:inner});el('div','ui-lbl',c,{text:label});return c;};
   const arrow=t=>{const e=el('div','uarr',row,{html:icon('chev',2.2)});anim(e,{in:t,a:'pop',d:.4});};
   card(11.3,'ساعات فيديو',`<div class="vs"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#C9CBD6"/></svg></div><div class="vbar"><i></i></div><div class="vtime lat">00:00:00</div>`);
   arrow(11.85);
@@ -358,7 +360,7 @@ function buildLogo(parent,t0,o={}){
   wrap.insertAdjacentHTML('beforeend',archSVG('larch'));
   const svg=wrap.querySelector('svg');const po=[...svg.querySelectorAll('.po')],pi=[...svg.querySelectorAll('.pi')],sp=svg.querySelector('.spark');
   const lw=el('div','lw',wrap,{text:'إيوان',id:o.id});const lt=el('div','lt',wrap,{text:'IWAN'});
-  const ts=t0+.72;
+  const ts=t0+.72;say('إيوان',ts);
   anim(lw,{in:ts,a:'slam',d:.55,sfx:'impact'});anim(lt,{in:ts+.3,a:'fade',d:.8});anim(glow,{in:ts,a:'fade',d:.5});
   sp.style.transformOrigin='300px -37px';
   bursts.push({t:ts+.02,id:o.id,n:110,sp:1700,seed:Math.round(t0*10)});flashes.push({t:ts,a:.34});shakes.push({t:ts,a:18});
@@ -400,7 +402,7 @@ function buildLogo(parent,t0,o={}){
 
   const d=grp(s,{in:23.78});
   const path=el('div','path',d);const nodes=[];
-  const step=(t,tag,pre,key,ic)=>{const st=el('div','step',path);anim(st,{in:t,a:'rise',d:.55,sfx:'pop'});
+  const step=(t,tag,pre,key,ic)=>{say(pre,t);say(key,t+.22);const st=el('div','step',path);anim(st,{in:t,a:'rise',d:.55,sfx:'pop'});
     const n=el('div','node',st);const f=el('i','fill',n);n.insertAdjacentHTML('beforeend',icon(ic,1.8));const sv=n.querySelector('svg');
     const tx=el('div','txt',st);el('div','tag',tx,{text:tag});el('div','pre',tx,{text:pre});const k=el('div','key',tx);const kw=el('span','w gold',k,{text:key});anim(kw,{in:t+.22,a:'pop',d:.5});
     customs.push(tt=>{const v=EASE.outCubic(prog(tt,t+.08,t+.45));f.style.opacity=v.toFixed(3);n.style.boxShadow=`0 0 ${(70*v).toFixed(1)}px rgba(247,183,51,${(.55*v).toFixed(3)})`;sv.style.color=v>.5?'#0A0D1F':'#F5EFE4';n.style.borderColor=v>.5?'transparent':'';});
@@ -419,7 +421,7 @@ function buildLogo(parent,t0,o={}){
   const s=scene(27.05,37.05);
   const a=grp(s,{in:27.05,out:31.68,oa:'shrink',od:.36});
   const grid=el('div','bento',a);
-  const card=(t,label,ic,wide,ord)=>{const c=el('div','card'+(wide?' wide':''),grid,{style:`order:${ord}`});anim(c,{in:t,a:'pop',d:.5,sfx:'pop'});const hl=el('i','hl',c);c.insertAdjacentHTML('beforeend',icon(ic,1.6));const sv=c.querySelector('svg');el('div','lbl',c,{text:label});
+  const card=(t,label,ic,wide,ord)=>{say(label,t);const c=el('div','card'+(wide?' wide':''),grid,{style:`order:${ord}`});anim(c,{in:t,a:'pop',d:.5,sfx:'pop'});const hl=el('i','hl',c);c.insertAdjacentHTML('beforeend',icon(ic,1.6));const sv=c.querySelector('svg');el('div','lbl',c,{text:label});
     customs.push(tt=>{const v=prog(tt,t,t+.15)*(1-prog(tt,t+1.0,t+1.45));hl.style.opacity=v.toFixed(3);sv.style.color=v>.4?'#F7B733':'#F5EFE4';});};
   card(27.28,'التكنولوجيا','code',false,1);
   card(28.15,'الأمن السيبراني','shield',true,3);
@@ -551,7 +553,7 @@ function render(t){
 }
 function absPos(e){let x=0,y=0,n=e;while(n&&n!==stage){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent;}return{x:x+e.offsetWidth/2,y:y+e.offsetHeight/2};}
 
-window.DUR=DUR;window.FPS=FPS;window.CUES=CUES.sort((a,b)=>a.t-b.t);
+window.DUR=DUR;window.FPS=FPS;window.CUES=CUES.sort((a,b)=>a.t-b.t);window.WORDS=WORDS.sort((a,b)=>a.t-b.t);
 window.renderFrame=t=>render(t);
 (async()=>{
   await Promise.all([...document.fonts].map(f=>f.load().catch(()=>{})));
@@ -565,11 +567,15 @@ window.renderFrame=t=>render(t);
   const fit=()=>{const s=Math.min(innerWidth/W,(innerHeight-52)/H);stage.style.transform=`scale(${s})`;stage.style.left=((innerWidth-W*s)/2)+'px';};
   addEventListener('resize',fit);fit();
   const ui=el('div','',document.body,{id:'ui',html:`<button id="pp">▶</button><input id="sc" type="range" min="0" max="${DUR}" step="0.01" value="0"><span id="tl">0.00s</span>`});
-  const au=new Audio('out/iwan-music-sfx.wav');let playing=false,t0=0,start=0;
   const sc=$('#sc'),tl=$('#tl'),pp=$('#pp');
-  const show=t=>{render(t);sc.value=t;tl.textContent=t.toFixed(2)+'s';};
-  const loop=()=>{if(!playing)return;let t=(performance.now()-start)/1000+t0;if(t>=DUR){t=DUR;playing=false;pp.textContent='▶';au.pause();}show(t);requestAnimationFrame(loop);};
-  pp.onclick=()=>{playing=!playing;pp.textContent=playing?'❚❚':'▶';if(playing){t0=+sc.value>=DUR?0:+sc.value;start=performance.now();au.currentTime=t0;au.play().catch(()=>{});loop();}else au.pause();};
+  // with a voiceover warp, the player runs in voice time and maps back to animation time
+  const WP=window.WARP,PD=WP?WP.dur:DUR,A=WP?WP.anchors:[[0,0],[DUR,DUR]];
+  const toAnim=T=>{for(let i=1;i<A.length;i++)if(T<=A[i][1]){const[t0,v0]=A[i-1],[t1,v1]=A[i];return t0+(t1-t0)*(T-v0)/(v1-v0);}return A[A.length-1][0]+(T-A[A.length-1][1]);};
+  sc.max=PD;
+  const au=new Audio(WP?'out/iwan-mix.wav':'out/iwan-music-sfx.wav');let playing=false,t0=0,start=0;
+  const show=T=>{render(toAnim(T));sc.value=T;tl.textContent=T.toFixed(2)+'s';};
+  const loop=()=>{if(!playing)return;let t=(performance.now()-start)/1000+t0;if(t>=PD){t=PD;playing=false;pp.textContent='▶';au.pause();}show(t);requestAnimationFrame(loop);};
+  pp.onclick=()=>{playing=!playing;pp.textContent=playing?'❚❚':'▶';if(playing){t0=+sc.value>=PD?0:+sc.value;start=performance.now();au.currentTime=t0;au.play().catch(()=>{});loop();}else au.pause();};
   sc.oninput=()=>{playing=false;pp.textContent='▶';au.pause();show(+sc.value);};
   addEventListener('keydown',e=>{if(e.code==='Space'){e.preventDefault();pp.click();}});
 })();
