@@ -1,0 +1,228 @@
+{
+ "dur": 44,
+ "fps": 30,
+ "cues": [
+  {
+   "t": 0,
+   "type": "boom"
+  },
+  {
+   "t": 2.06,
+   "type": "swish"
+  },
+  {
+   "t": 2.72,
+   "type": "hit"
+  },
+  {
+   "t": 3.92,
+   "type": "whoosh"
+  },
+  {
+   "t": 5.72,
+   "type": "swish"
+  },
+  {
+   "t": 6.53,
+   "type": "thud",
+   "i": 0
+  },
+  {
+   "t": 6.77,
+   "type": "thud",
+   "i": 1
+  },
+  {
+   "t": 7.01,
+   "type": "thud",
+   "i": 2
+  },
+  {
+   "t": 7.25,
+   "type": "thud",
+   "i": 3
+  },
+  {
+   "t": 7.85,
+   "type": "swish"
+  },
+  {
+   "t": 9.56,
+   "type": "glitch"
+  },
+  {
+   "t": 9.58,
+   "type": "fall"
+  },
+  {
+   "t": 9.98,
+   "type": "whoosh"
+  },
+  {
+   "t": 11.3,
+   "type": "pop"
+  },
+  {
+   "t": 12.22,
+   "type": "pop"
+  },
+  {
+   "t": 12.45,
+   "type": "tick"
+  },
+  {
+   "t": 12.6,
+   "type": "tick"
+  },
+  {
+   "t": 12.75,
+   "type": "tick"
+  },
+  {
+   "t": 13.1,
+   "type": "pop"
+  },
+  {
+   "t": 13.92,
+   "type": "swish"
+  },
+  {
+   "t": 14.58,
+   "type": "impact"
+  },
+  {
+   "t": 16.05,
+   "type": "riser",
+   "end": 17.97
+  },
+  {
+   "t": 16.98,
+   "type": "whoosh"
+  },
+  {
+   "t": 17.97,
+   "type": "impact"
+  },
+  {
+   "t": 19.22,
+   "type": "swish"
+  },
+  {
+   "t": 19.95,
+   "type": "pop"
+  },
+  {
+   "t": 20.6,
+   "type": "scratch"
+  },
+  {
+   "t": 21.75,
+   "type": "swish"
+  },
+  {
+   "t": 23.75,
+   "type": "swish"
+  },
+  {
+   "t": 23.85,
+   "type": "pop"
+  },
+  {
+   "t": 24.8,
+   "type": "pop"
+  },
+  {
+   "t": 25.75,
+   "type": "pop"
+  },
+  {
+   "t": 26.22,
+   "type": "shimmer"
+  },
+  {
+   "t": 26.98,
+   "type": "whoosh"
+  },
+  {
+   "t": 27.28,
+   "type": "pop"
+  },
+  {
+   "t": 28.15,
+   "type": "pop"
+  },
+  {
+   "t": 29.25,
+   "type": "pop"
+  },
+  {
+   "t": 29.95,
+   "type": "pop"
+  },
+  {
+   "t": 30.65,
+   "type": "pop"
+  },
+  {
+   "t": 31.58,
+   "type": "swish"
+  },
+  {
+   "t": 31.62,
+   "type": "gather"
+  },
+  {
+   "t": 31.72,
+   "type": "hit"
+  },
+  {
+   "t": 34.08,
+   "type": "swish"
+  },
+  {
+   "t": 34.15,
+   "type": "flow"
+  },
+  {
+   "t": 36.98,
+   "type": "whoosh"
+  },
+  {
+   "t": 38.92,
+   "type": "swish"
+  },
+  {
+   "t": 39.28,
+   "type": "hit"
+  },
+  {
+   "t": 40.25,
+   "type": "riser",
+   "end": 41.52
+  },
+  {
+   "t": 40.75,
+   "type": "swish"
+  },
+  {
+   "t": 41.52,
+   "type": "impact"
+  },
+  {
+   "t": 41.98,
+   "type": "tag"
+  },
+  {
+   "t": 42.38,
+   "type": "tag"
+  },
+  {
+   "t": 42.78,
+   "type": "tag"
+  },
+  {
+   "t": 42.95,
+   "type": "shimmer"
+  }
+ ]
+}
