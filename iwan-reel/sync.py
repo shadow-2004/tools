@@ -78,7 +78,7 @@ for ia, ib in pairs:
     if td <= t0 + 0.04 or tv <= v0 + 0.04:
         continue
     slope = (tv - v0) / (td - t0)
-    if not 0.33 <= slope <= 3.2:
+    if not 0.3 <= slope <= 6.0:
         continue
     anchors.append((td, tv))
 

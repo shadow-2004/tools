@@ -58,7 +58,7 @@ async function main() {
     await page.evaluate(t => window.renderFrame(t), Number(arg || 1.6));
     await page.screenshot({ path: path.join(OUT, 'cover.jpg'), type: 'jpeg', quality: 95 });
   } else {
-    fs.writeFileSync(path.join(OUT, 'cues.json'), JSON.stringify({ dur, fps, cues }, null, 1));
+    fs.writeFileSync(path.join(OUT, 'cues.json'), JSON.stringify({ dur, fps, cues, words }, null, 1));
     const dir = process.env.FRAMES_DIR || path.join(ROOT, 'frames');
     fs.mkdirSync(dir, { recursive: true });
     const warp = loadWarp(dur);

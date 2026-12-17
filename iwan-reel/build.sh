@@ -2,6 +2,7 @@
 # Full pipeline. Needs node + playwright (Chromium), python3 + numpy/scipy/pyloudnorm/requests, ffmpeg.
 #
 # Voiceover (optional, needs an ElevenLabs key on the network proxy):
+#   python3 dialogue.py                      (default: 5 voices in conversation, lines cached in out/voice/lines)
 #   python3 tts.py narrate <voice_id> eleven_multilingual_v2     (XI_SPEED=1.12 XI_FREE=1 on the free plan)
 # If out/voice/alignment.json exists, the video is re-timed so every word pops in as it is spoken.
 set -euo pipefail
@@ -10,7 +11,11 @@ FR="${FRAMES_DIR:-$PWD/frames}"
 mkdir -p "$FR" out && rm -f "$FR"/*.jpg
 
 node render.cjs cues                         # cue + spoken-word times from the animation timeline
-if [ -f out/voice/alignment.json ]; then
+VOICE_MODE="${VOICE_MODE:-dialogue}"          # dialogue (several people) | narrator (one voice)
+if [ "$VOICE_MODE" = dialogue ] && [ -d out/voice/lines ]; then
+  python3 dialogue.py                        # multi-voice conversation (cached lines, auto dialect check)
+  python3 sync.py
+elif [ -f out/voice/alignment.json ]; then
   python3 tighten.py 1.05                    # shorter pauses, dramatic beats, remapped word times
   python3 sync.py                            # word-level time warp -> out/warp.json, out/voice/voice.wav
 else
