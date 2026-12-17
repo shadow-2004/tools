@@ -5,3 +5,4 @@ out/voice/tight.wav
 out/voice/voice.wav
 out/voice/sample-*.mp3
 out/voice/design-*.mp3
+__pycache__/
