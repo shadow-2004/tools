@@ -19,7 +19,9 @@ LEAD = 0.10   # words appear this much before they are spoken
 HOLD = 1.9    # end card stays this long after the last spoken word ends
 
 cues = json.load(open(os.path.join(OUT, "cues.json")))
-al = json.load(open(os.path.join(OUT, "voice", "alignment.json")))["alignment"]
+_tight = os.path.exists(os.path.join(OUT, "voice", "alignment-tight.json"))
+al = json.load(open(os.path.join(OUT, "voice", "alignment-tight.json" if _tight else "alignment.json")))["alignment"]
+SRC = os.path.join(OUT, "voice", "tight.wav" if _tight else "narration.mp3")
 
 
 def norm(w):
@@ -90,7 +92,7 @@ slopes = [(b[1] - a[1]) / (b[0] - a[0]) for a, b in zip(anchors, anchors[1:])]
 json.dump({"anchors": anchors, "dur": v_end, "voice_offset": VOFF}, open(os.path.join(OUT, "warp.json"), "w"))
 open(os.path.join(OUT, "warp.js"), "w").write("window.WARP=" + json.dumps({"anchors": anchors, "dur": v_end}) + ";\n")
 
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(OUT, "voice", "narration.mp3"),
+subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", SRC,
                 "-af", f"adelay={int(VOFF * 1000)}:all=1,apad", "-t", f"{v_end:.3f}", "-ar", "48000", "-ac", "2",
                 os.path.join(OUT, "voice", "voice.wav")], check=True)
 

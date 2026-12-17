@@ -4,6 +4,8 @@
     python3 tts.py add <public_owner_id> <voice_id> <name>   # add a library voice to your account
     python3 tts.py sample <voice_id> [model]      # short test line -> out/voice/sample-<voice_id>.mp3
     python3 tts.py narrate <voice_id> [model]     # full script -> out/voice/narration.mp3 + alignment.json
+    python3 tts.py design                         # Voice Design (works on the free plan): 3 Levantine male previews
+    python3 tts.py save <generated_voice_id> <name>   # keep one designed preview as a voice in your account
 
 The API key is never stored here: requests go out without it and the session's network proxy adds it.
 """
@@ -83,9 +85,10 @@ def tts(voice_id, text, model, out_mp3, timestamps=True):
         body["voice_settings"] = {"stability": 0.5, "similarity_boost": 0.8, "use_speaker_boost": True}
         body["language_code"] = "ar"
     else:
-        body["voice_settings"] = {"stability": 0.42, "similarity_boost": 0.8, "style": 0.28, "use_speaker_boost": True}
+        body["voice_settings"] = {"stability": 0.42, "similarity_boost": 0.8, "style": 0.28, "use_speaker_boost": True,
+                                  "speed": float(os.environ.get("XI_SPEED", "1.0"))}
     path = f"/v1/text-to-speech/{voice_id}" + ("/with-timestamps" if timestamps else "")
-    for fmt in ("mp3_44100_192", "mp3_44100_128"):
+    for fmt in ("mp3_44100_128",) if os.environ.get("XI_FREE") else ("mp3_44100_192", "mp3_44100_128"):
         r = S.post(API + path, params={"output_format": fmt}, json=body, timeout=300)
         if r.status_code < 400:
             break
@@ -125,6 +128,39 @@ def cmd_narrate(voice_id, model="eleven_v3"):
     print(f"wrote {out} ({model}), {len(al['characters'])} aligned chars, ends at {al['character_end_times_seconds'][-1]:.2f}s")
 
 
+DESIGN_PROMPT = ("A middle-aged Levantine Arab man from Amman, Jordan, with a warm, deep and confident voice and a "
+                 "natural Jordanian-Palestinian Shami accent. He speaks colloquial Levantine Arabic like a professional "
+                 "brand narrator for an inspiring social media video: clear, calm, persuasive. Studio-quality recording.")
+DESIGN_TEXT = ("إيوان مش مكان بتروح عليه عشان تتعلّم... على الأقل، مش بالمعنى اللي بتفكّر فيه. "
+               "إيوان بدأت من سؤال بسيط... ليش في ناس معها شهادات، وبتعرف معلومات كتير، بس لما تيجي تواجه سوق العمل، "
+               "بتكتشف إنها لسّه مش جاهزة؟")
+
+
+def cmd_design():
+    body = {"voice_description": DESIGN_PROMPT, "model_id": "eleven_ttv_v3", "text": DESIGN_TEXT, "guidance_scale": 5}
+    r = S.post(f"{API}/v1/text-to-voice/design", json=body, timeout=300)
+    if r.status_code >= 400:
+        print("design (v3) failed:", r.status_code, r.text[:300])
+        body = {"voice_description": DESIGN_PROMPT, "text": DESIGN_TEXT}
+        r = check(S.post(f"{API}/v1/text-to-voice/create-previews", json=body, timeout=300))
+    previews = r.json()["previews"]
+    meta = []
+    for i, p in enumerate(previews, 1):
+        b64 = p.get("audio_base_64") or p.get("audio_base64")
+        f = os.path.join(VDIR, f"design-{i}.mp3")
+        open(f, "wb").write(base64.b64decode(b64))
+        meta.append({"file": f, "generated_voice_id": p["generated_voice_id"], "duration": p.get("duration_secs")})
+        print(f"preview {i}: {p['generated_voice_id']}  {p.get('duration_secs')}s -> {f}")
+    json.dump(meta, open(os.path.join(VDIR, "design.json"), "w"), indent=1)
+
+
+def cmd_save(gid, name):
+    r = check(S.post(f"{API}/v1/text-to-voice", json={"voice_name": name, "voice_description": DESIGN_PROMPT,
+                                                       "generated_voice_id": gid}, timeout=120))
+    print("saved voice_id:", r.json()["voice_id"])
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"voices": cmd_voices, "add": cmd_add, "sample": cmd_sample, "narrate": cmd_narrate}[a[0]](*a[1:])
+    {"voices": cmd_voices, "add": cmd_add, "sample": cmd_sample, "narrate": cmd_narrate,
+     "design": cmd_design, "save": cmd_save}[a[0]](*a[1:])
