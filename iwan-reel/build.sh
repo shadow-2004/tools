@@ -31,7 +31,8 @@ else
 fi
 python3 audio.py                             # out/iwan-music-sfx.wav (+ out/iwan-mix.wav with the voice)
 FRAMES_DIR="$FR" node render.cjs frames 3    # 1080x1920 @ 30 fps
-node render.cjs cover 1.6                    # out/cover.jpg
+COVER_T="${COVER_T:-$([ "$VOICE_MODE" = recording ] && echo 2.9 || echo 1.6)}"
+node render.cjs cover "$COVER_T"             # out/cover.jpg
 
 VF="scale=in_range=pc:out_range=tv:out_color_matrix=bt709,format=yuv420p"
 X264=(-c:v libx264 -preset slow -crf 18 -profile:v high -level 4.2 -g 60 -colorspace bt709 -color_primaries bt709 -color_trc bt709)

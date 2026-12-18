@@ -37,6 +37,14 @@ r.raise_for_status()
 res = r.json()
 json.dump(res, open(os.path.join(VD, "transcript.json"), "w"), ensure_ascii=False, indent=1)
 
+# words the transcriber gets wrong (brand name heard as English letters)
+FIX = {"E1": "إيوان", "E1،": "إيوان،", "E1.": "إيوان.", "I1": "إيوان", "Iwan": "إيوان", "IWAN": "إيوان"}
+for w in res.get("words", []):
+    if w.get("text") in FIX:
+        w["text"] = FIX[w["text"]]
+        w.pop("characters", None)
+res["text"] = "".join(w["text"] for w in res.get("words", []) if w.get("type") != "audio_event")
+
 chars, st, en = [], [], []
 for w in res.get("words", []):
     if w.get("type") == "audio_event":

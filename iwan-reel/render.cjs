@@ -31,7 +31,7 @@ async function openPage(browser) {
   const ctx = await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   const page = await ctx.newPage();
   page.on('pageerror', e => console.error('PAGE ERROR:', e.message));
-  page.on('console', m => { if ((m.type() === 'error' || m.type() === 'warning') && !m.text().includes('GL Driver Message')) console.error('console:', m.text()); });
+  page.on('console', m => { if ((m.type() === 'error' || m.type() === 'warning') && !m.text().includes('GL Driver Message') && !m.text().includes('ERR_FILE_NOT_FOUND')) console.error('console:', m.text()); });
   await page.goto(URL);
   await page.waitForFunction(() => window.READY === true, null, { timeout: 60000 });
   return page;
