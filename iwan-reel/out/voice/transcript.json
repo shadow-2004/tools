@@ -1,723 +1,890 @@
 {
  "language_code": "ara",
- "language_probability": 0.975676953792572,
- "text": "معقول تكون إنت المشكلة؟ بلشنا من سؤال بسيط: ليه في ناس معاها شهادات، بتعرف معلومات كتير، بس لما تيجي تواجه سوق العمل بتكتشف إنها لسا مو جاهزة؟ وليه التعليم صار عبارة عن ساعات فيديو، امتحان، وشهادة، بدل ما يكون تجربة بتغير من قدراتك؟ ومن هون إجت فكرة إيوان، مو عشان نضيف دورة جديدة لقائمة دوراتك، لكن عشان نبني تجربة مختلفة تبدأ من المعرفة، تمر بالتجربة، وتنتهي بالخبرة والإنجاز. من التكنولوجيا والأمن السيبراني للأعمال والإدارة وحتى التسويق، بنجمع أهل المعرفة والخبرة وبنحول خبراتهم لمسارات تعليمية إلها معنى. إيوان مش بس شو بتتعلم، إيوان شو بتقدر تعمل باللي تعلمته.",
+ "language_probability": 0.9714211225509644,
+ "text": "معقول تكون إنت المشكلة؟ بلشنا من سؤال بسيط: ليه فيه ناس معاها شهادات، بتعرف معلومات كتير، بس لما تيجي تواجه سوق العمل بتكتشف إنها لسه مو جاهزة؟ وليه التعليم صار عبارة عن ساعات فيديو، امتحان، وشهادة بدل ما يكون تجربة بتغير من قدراتك؟ ومن هون إجت فكرة إيوان، مو عشان نضيف دورة جديدة لقائمة دوراتك، لكن عشان نبني تجربة مختلفة تبدأ من المعرفة، تمر بالتجربة، وتنتهي بالخبرة والإنجاز. من التكنولوجيا والأمن السيبراني للأعمال والإدارة وحتى التسويق، بنجمع أهل المعرفة والخبرة وبنحول خبراتهم لمسارات تعليمية إلها معنى. إيوان مش بس شو بتتعلم، إيوان شو بتقدر تعمل باللي تعلمته.",
  "words": [
   {
    "text": "معقول",
-   "start": 0.12,
-   "end": 0.46,
+   "start": 0.1,
+   "end": 0.44,
    "type": "word",
-   "logprob": -0.02,
+   "logprob": -0.05,
    "characters": [
     {
      "text": "م",
-     "start": 0.12,
-     "end": 0.2
+     "start": 0.1,
+     "end": 0.18
     },
     {
      "text": "ع",
-     "start": 0.2,
-     "end": 0.3
+     "start": 0.18,
+     "end": 0.28
     },
     {
      "text": "ق",
-     "start": 0.3,
-     "end": 0.34
+     "start": 0.28,
+     "end": 0.3
     },
     {
      "text": "و",
-     "start": 0.34,
-     "end": 0.44
+     "start": 0.3,
+     "end": 0.4
     },
     {
      "text": "ل",
-     "start": 0.44,
-     "end": 0.46
+     "start": 0.4,
+     "end": 0.44
     }
    ]
   },
   {
    "text": " ",
-   "start": 0.46,
-   "end": 0.6,
+   "start": 0.44,
+   "end": 0.54,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 0.46,
-     "end": 0.6
+     "start": 0.44,
+     "end": 0.54
     }
    ]
   },
   {
    "text": "تكون",
-   "start": 0.6,
-   "end": 1.12,
+   "start": 0.54,
+   "end": 1.0,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 0.6,
-     "end": 0.7
+     "start": 0.54,
+     "end": 0.64
     },
     {
      "text": "ك",
-     "start": 0.7,
-     "end": 0.78
+     "start": 0.64,
+     "end": 0.72
     },
     {
      "text": "و",
-     "start": 0.78,
-     "end": 0.94
+     "start": 0.72,
+     "end": 0.86
     },
     {
      "text": "ن",
-     "start": 0.94,
-     "end": 1.12
+     "start": 0.86,
+     "end": 1.0
     }
    ]
   },
   {
    "text": " ",
-   "start": 1.12,
-   "end": 1.52,
+   "start": 1.0,
+   "end": 1.38,
    "type": "spacing",
-   "logprob": -0.02,
+   "logprob": -0.07,
    "characters": [
     {
      "text": " ",
-     "start": 1.12,
-     "end": 1.52
+     "start": 1.0,
+     "end": 1.38
     }
    ]
   },
   {
    "text": "إنت",
-   "start": 1.52,
-   "end": 1.82,
+   "start": 1.38,
+   "end": 1.6,
    "type": "word",
-   "logprob": -0.01,
+   "logprob": -0.02,
    "characters": [
     {
      "text": "إ",
-     "start": 1.52,
-     "end": 1.6
+     "start": 1.38,
+     "end": 1.46
     },
     {
      "text": "ن",
-     "start": 1.6,
-     "end": 1.72
+     "start": 1.46,
+     "end": 1.56
     },
     {
      "text": "ت",
-     "start": 1.72,
-     "end": 1.82
+     "start": 1.56,
+     "end": 1.6
     }
    ]
   },
   {
    "text": " ",
-   "start": 1.82,
-   "end": 1.82,
+   "start": 1.6,
+   "end": 1.66,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 1.82,
-     "end": 1.82
+     "start": 1.6,
+     "end": 1.66
     }
    ]
   },
   {
    "text": "المشكلة؟",
-   "start": 1.84,
-   "end": 2.4,
+   "start": 1.66,
+   "end": 2.2,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 1.84,
-     "end": 1.86
+     "start": 1.66,
+     "end": 1.7
     },
     {
      "text": "ل",
-     "start": 1.86,
-     "end": 1.94
+     "start": 1.7,
+     "end": 1.76
     },
     {
      "text": "م",
-     "start": 1.94,
-     "end": 2.06
+     "start": 1.76,
+     "end": 1.88
     },
     {
      "text": "ش",
-     "start": 2.06,
-     "end": 2.16
+     "start": 1.88,
+     "end": 1.98
     },
     {
      "text": "ك",
-     "start": 2.16,
-     "end": 2.28
+     "start": 1.98,
+     "end": 2.08
     },
     {
      "text": "ل",
-     "start": 2.28,
-     "end": 2.3
+     "start": 2.08,
+     "end": 2.1
     },
     {
      "text": "ة",
-     "start": 2.3,
-     "end": 2.4
+     "start": 2.1,
+     "end": 2.2
     },
     {
      "text": "؟",
-     "start": 2.4,
-     "end": 2.4
+     "start": 2.2,
+     "end": 2.2
     }
    ]
   },
   {
    "text": " ",
-   "start": 2.4,
-   "end": 2.4,
+   "start": 2.2,
+   "end": 2.68,
    "type": "spacing",
    "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 2.4,
-     "end": 2.4
+     "start": 2.2,
+     "end": 2.68
     }
    ]
   },
   {
    "text": "بلشنا",
-   "start": 3.24,
-   "end": 3.92,
+   "start": 2.68,
+   "end": 3.3,
    "type": "word",
    "logprob": -0.01,
    "characters": [
     {
      "text": "ب",
-     "start": 3.24,
-     "end": 3.36
+     "start": 2.68,
+     "end": 2.78
     },
     {
      "text": "ل",
-     "start": 3.36,
-     "end": 3.62
+     "start": 2.78,
+     "end": 3.04
     },
     {
      "text": "ش",
-     "start": 3.62,
-     "end": 3.72
+     "start": 3.04,
+     "end": 3.12
     },
     {
      "text": "ن",
-     "start": 3.72,
-     "end": 3.82
+     "start": 3.12,
+     "end": 3.2
     },
     {
      "text": "ا",
-     "start": 3.82,
-     "end": 3.92
+     "start": 3.2,
+     "end": 3.3
     }
    ]
   },
   {
    "text": " ",
-   "start": 3.92,
-   "end": 3.98,
+   "start": 3.3,
+   "end": 3.36,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 3.92,
-     "end": 3.98
+     "start": 3.3,
+     "end": 3.36
     }
    ]
   },
   {
    "text": "من",
-   "start": 3.98,
-   "end": 4.16,
+   "start": 3.36,
+   "end": 3.52,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 3.98,
-     "end": 4.1
+     "start": 3.36,
+     "end": 3.46
     },
     {
      "text": "ن",
-     "start": 4.1,
-     "end": 4.16
+     "start": 3.46,
+     "end": 3.52
     }
    ]
   },
   {
    "text": " ",
-   "start": 4.16,
-   "end": 4.24,
+   "start": 3.52,
+   "end": 3.6,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 4.16,
-     "end": 4.24
+     "start": 3.52,
+     "end": 3.6
     }
    ]
   },
   {
    "text": "سؤال",
-   "start": 4.24,
-   "end": 4.58,
+   "start": 3.6,
+   "end": 3.9,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "س",
-     "start": 4.24,
-     "end": 4.3
+     "start": 3.6,
+     "end": 3.66
     },
     {
      "text": "ؤ",
-     "start": 4.3,
-     "end": 4.4
+     "start": 3.66,
+     "end": 3.72
     },
     {
      "text": "ا",
-     "start": 4.4,
-     "end": 4.52
+     "start": 3.74,
+     "end": 3.86
     },
     {
      "text": "ل",
-     "start": 4.52,
-     "end": 4.58
+     "start": 3.86,
+     "end": 3.9
     }
    ]
   },
   {
    "text": " ",
-   "start": 4.58,
-   "end": 4.62,
+   "start": 3.9,
+   "end": 3.94,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 4.58,
-     "end": 4.62
+     "start": 3.9,
+     "end": 3.94
     }
    ]
   },
   {
    "text": "بسيط:",
-   "start": 4.62,
-   "end": 5.16,
+   "start": 3.94,
+   "end": 4.42,
    "type": "word",
-   "logprob": -0.01,
+   "logprob": -0.02,
    "characters": [
     {
      "text": "ب",
-     "start": 4.62,
-     "end": 4.78
+     "start": 3.94,
+     "end": 4.08
     },
     {
      "text": "س",
-     "start": 4.78,
-     "end": 4.86
+     "start": 4.08,
+     "end": 4.16
     },
     {
      "text": "ي",
-     "start": 4.86,
-     "end": 5.0
+     "start": 4.16,
+     "end": 4.3
     },
     {
      "text": "ط",
-     "start": 5.0,
-     "end": 5.16
+     "start": 4.3,
+     "end": 4.42
     },
     {
      "text": ":",
-     "start": 5.16,
-     "end": 5.16
+     "start": 4.42,
+     "end": 4.42
     }
    ]
   },
   {
    "text": " ",
-   "start": 5.16,
-   "end": 5.7,
+   "start": 4.42,
+   "end": 4.8,
    "type": "spacing",
-   "logprob": -0.02,
+   "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 5.16,
-     "end": 5.7
+     "start": 4.42,
+     "end": 4.8
     }
    ]
   },
   {
    "text": "ليه",
-   "start": 5.7,
-   "end": 5.82,
+   "start": 4.8,
+   "end": 4.92,
    "type": "word",
-   "logprob": -0.02,
+   "logprob": -0.01,
    "characters": [
     {
      "text": "ل",
-     "start": 5.7,
-     "end": 5.74
+     "start": 4.8,
+     "end": 4.84
     },
     {
      "text": "ي",
-     "start": 5.74,
-     "end": 5.8
+     "start": 4.84,
+     "end": 4.9
     },
     {
      "text": "ه",
-     "start": 5.8,
-     "end": 5.82
+     "start": 4.9,
+     "end": 4.92
     }
    ]
   },
   {
    "text": " ",
-   "start": 5.82,
-   "end": 5.88,
+   "start": 4.92,
+   "end": 4.96,
    "type": "spacing",
-   "logprob": -0.63,
+   "logprob": -0.58,
    "characters": [
     {
      "text": " ",
-     "start": 5.82,
-     "end": 5.88
+     "start": 4.92,
+     "end": 4.96
     }
    ]
   },
   {
-   "text": "في",
-   "start": 5.88,
-   "end": 6.02,
+   "text": "فيه",
+   "start": 4.96,
+   "end": 5.1,
    "type": "word",
-   "logprob": -0.63,
+   "logprob": -0.58,
    "characters": [
     {
      "text": "ف",
-     "start": 5.88,
-     "end": 5.92
+     "start": 4.96,
+     "end": 5.0
     },
     {
      "text": "ي",
-     "start": 5.94,
-     "end": 6.02
+     "start": 5.0,
+     "end": 5.06
+    },
+    {
+     "text": "ه",
+     "start": 5.06,
+     "end": 5.1
     }
    ]
   },
   {
    "text": " ",
-   "start": 6.02,
-   "end": 6.06,
+   "start": 5.1,
+   "end": 5.14,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 6.02,
-     "end": 6.06
+     "start": 5.1,
+     "end": 5.14
     }
    ]
   },
   {
    "text": "ناس",
-   "start": 6.06,
-   "end": 6.56,
+   "start": 5.14,
+   "end": 5.6,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ن",
-     "start": 6.06,
-     "end": 6.16
+     "start": 5.14,
+     "end": 5.22
     },
     {
      "text": "ا",
-     "start": 6.16,
-     "end": 6.4
+     "start": 5.22,
+     "end": 5.46
     },
     {
      "text": "س",
-     "start": 6.4,
-     "end": 6.56
+     "start": 5.46,
+     "end": 5.6
     }
    ]
   },
   {
    "text": " ",
-   "start": 6.56,
-   "end": 6.62,
+   "start": 5.6,
+   "end": 5.64,
    "type": "spacing",
-   "logprob": -0.12,
+   "logprob": -0.04,
    "characters": [
     {
      "text": " ",
-     "start": 6.56,
-     "end": 6.62
+     "start": 5.6,
+     "end": 5.64
     }
    ]
   },
   {
    "text": "معاها",
-   "start": 6.62,
-   "end": 6.94,
+   "start": 5.64,
+   "end": 5.94,
    "type": "word",
-   "logprob": -0.07,
+   "logprob": -0.02,
    "characters": [
     {
      "text": "م",
-     "start": 6.62,
-     "end": 6.7
+     "start": 5.64,
+     "end": 5.72
     },
     {
      "text": "ع",
-     "start": 6.7,
-     "end": 6.76
+     "start": 5.72,
+     "end": 5.78
     },
     {
      "text": "ا",
-     "start": 6.76,
-     "end": 6.84
+     "start": 5.78,
+     "end": 5.86
     },
     {
      "text": "ه",
-     "start": 6.84,
-     "end": 6.88
+     "start": 5.86,
+     "end": 5.88
     },
     {
      "text": "ا",
-     "start": 6.88,
-     "end": 6.94
+     "start": 5.88,
+     "end": 5.94
     }
    ]
   },
   {
    "text": " ",
-   "start": 6.94,
-   "end": 7.0,
+   "start": 5.94,
+   "end": 6.0,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 6.94,
-     "end": 7.0
+     "start": 5.94,
+     "end": 6.0
     }
    ]
   },
   {
    "text": "شهادات،",
-   "start": 7.0,
-   "end": 7.66,
+   "start": 6.0,
+   "end": 6.6,
    "type": "word",
    "logprob": -0.03,
    "characters": [
     {
      "text": "ش",
-     "start": 7.0,
-     "end": 7.1
+     "start": 6.0,
+     "end": 6.08
     },
     {
      "text": "ه",
-     "start": 7.1,
-     "end": 7.14
+     "start": 6.08,
+     "end": 6.12
     },
     {
      "text": "ا",
-     "start": 7.14,
-     "end": 7.26
+     "start": 6.12,
+     "end": 6.22
     },
     {
      "text": "د",
-     "start": 7.26,
-     "end": 7.36
+     "start": 6.22,
+     "end": 6.32
     },
     {
      "text": "ا",
-     "start": 7.36,
-     "end": 7.64
+     "start": 6.32,
+     "end": 6.58
     },
     {
      "text": "ت",
-     "start": 7.64,
-     "end": 7.66
+     "start": 6.58,
+     "end": 6.6
     },
     {
      "text": "،",
-     "start": 7.66,
-     "end": 7.66
+     "start": 6.6,
+     "end": 6.6
     }
    ]
   },
   {
    "text": " ",
-   "start": 7.66,
-   "end": 7.88,
+   "start": 6.6,
+   "end": 6.8,
    "type": "spacing",
-   "logprob": -0.1,
+   "logprob": -0.04,
    "characters": [
     {
      "text": " ",
-     "start": 7.66,
-     "end": 7.88
+     "start": 6.6,
+     "end": 6.8
     }
    ]
   },
   {
    "text": "بتعرف",
-   "start": 7.88,
-   "end": 8.2,
+   "start": 6.8,
+   "end": 7.08,
    "type": "word",
-   "logprob": -0.04,
+   "logprob": -0.02,
    "characters": [
     {
      "text": "ب",
-     "start": 7.88,
-     "end": 7.9
+     "start": 6.8,
+     "end": 6.82
     },
     {
      "text": "ت",
-     "start": 7.9,
-     "end": 8.0
+     "start": 6.82,
+     "end": 6.9
     },
     {
      "text": "ع",
-     "start": 8.0,
-     "end": 8.06
+     "start": 6.92,
+     "end": 6.96
     },
     {
      "text": "ر",
-     "start": 8.06,
-     "end": 8.14
+     "start": 6.96,
+     "end": 7.04
     },
     {
      "text": "ف",
-     "start": 8.14,
-     "end": 8.2
+     "start": 7.04,
+     "end": 7.08
     }
    ]
   },
   {
    "text": " ",
-   "start": 8.2,
+   "start": 7.08,
+   "end": 7.12,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 7.08,
+     "end": 7.12
+    }
+   ]
+  },
+  {
+   "text": "معلومات",
+   "start": 7.12,
+   "end": 7.58,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "م",
+     "start": 7.12,
+     "end": 7.18
+    },
+    {
+     "text": "ع",
+     "start": 7.18,
+     "end": 7.26
+    },
+    {
+     "text": "ل",
+     "start": 7.26,
+     "end": 7.3
+    },
+    {
+     "text": "و",
+     "start": 7.3,
+     "end": 7.36
+    },
+    {
+     "text": "م",
+     "start": 7.36,
+     "end": 7.42
+    },
+    {
+     "text": "ا",
+     "start": 7.42,
+     "end": 7.52
+    },
+    {
+     "text": "ت",
+     "start": 7.52,
+     "end": 7.58
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 7.58,
+   "end": 7.64,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 7.58,
+     "end": 7.64
+    }
+   ]
+  },
+  {
+   "text": "كتير،",
+   "start": 7.64,
+   "end": 8.039,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ك",
+     "start": 7.64,
+     "end": 7.72
+    },
+    {
+     "text": "ت",
+     "start": 7.72,
+     "end": 7.82
+    },
+    {
+     "text": "ي",
+     "start": 7.82,
+     "end": 8.0
+    },
+    {
+     "text": "ر",
+     "start": 8.0,
+     "end": 8.039
+    },
+    {
+     "text": "،",
+     "start": 8.039,
+     "end": 8.039
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 8.039,
    "end": 8.24,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 8.2,
+     "start": 8.039,
      "end": 8.24
     }
    ]
   },
   {
-   "text": "معلومات",
+   "text": "بس",
    "start": 8.24,
-   "end": 8.76,
+   "end": 8.36,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
-     "text": "م",
+     "text": "ب",
      "start": 8.24,
-     "end": 8.3
+     "end": 8.32
     },
     {
-     "text": "ع",
-     "start": 8.3,
-     "end": 8.38
-    },
-    {
-     "text": "ل",
-     "start": 8.38,
-     "end": 8.44
-    },
-    {
-     "text": "و",
-     "start": 8.44,
-     "end": 8.5
-    },
-    {
-     "text": "م",
-     "start": 8.5,
-     "end": 8.56
-    },
-    {
-     "text": "ا",
-     "start": 8.56,
-     "end": 8.68
-    },
-    {
-     "text": "ت",
-     "start": 8.68,
-     "end": 8.76
+     "text": "س",
+     "start": 8.32,
+     "end": 8.36
     }
    ]
   },
   {
    "text": " ",
-   "start": 8.76,
-   "end": 8.8,
+   "start": 8.36,
+   "end": 8.4,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 8.76,
-     "end": 8.8
+     "start": 8.36,
+     "end": 8.4
     }
    ]
   },
   {
-   "text": "كتير،",
-   "start": 8.8,
+   "text": "لما",
+   "start": 8.4,
+   "end": 8.58,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ل",
+     "start": 8.4,
+     "end": 8.48
+    },
+    {
+     "text": "م",
+     "start": 8.48,
+     "end": 8.52
+    },
+    {
+     "text": "ا",
+     "start": 8.52,
+     "end": 8.58
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 8.58,
+   "end": 8.6,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 8.58,
+     "end": 8.6
+    }
+   ]
+  },
+  {
+   "text": "تيجي",
+   "start": 8.6,
+   "end": 8.86,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ت",
+     "start": 8.6,
+     "end": 8.66
+    },
+    {
+     "text": "ي",
+     "start": 8.66,
+     "end": 8.74
+    },
+    {
+     "text": "ج",
+     "start": 8.74,
+     "end": 8.78
+    },
+    {
+     "text": "ي",
+     "start": 8.78,
+     "end": 8.86
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 8.86,
+   "end": 8.9,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 8.86,
+     "end": 8.9
+    }
+   ]
+  },
+  {
+   "text": "تواجه",
+   "start": 8.9,
    "end": 9.24,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
-     "text": "ك",
-     "start": 8.8,
-     "end": 8.9
-    },
-    {
      "text": "ت",
      "start": 8.9,
+     "end": 8.96
+    },
+    {
+     "text": "و",
+     "start": 8.96,
      "end": 9.0
     },
     {
-     "text": "ي",
+     "text": "ا",
      "start": 9.0,
-     "end": 9.22
+     "end": 9.1
     },
     {
-     "text": "ر",
-     "start": 9.22,
-     "end": 9.24
+     "text": "ج",
+     "start": 9.1,
+     "end": 9.12
     },
     {
-     "text": "،",
-     "start": 9.24,
+     "text": "ه",
+     "start": 9.16,
      "end": 9.24
     }
    ]
@@ -725,788 +892,775 @@
   {
    "text": " ",
    "start": 9.24,
-   "end": 9.46,
+   "end": 9.3,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
      "start": 9.24,
-     "end": 9.46
-    }
-   ]
-  },
-  {
-   "text": "بس",
-   "start": 9.46,
-   "end": 9.6,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ب",
-     "start": 9.46,
-     "end": 9.56
-    },
-    {
-     "text": "س",
-     "start": 9.56,
-     "end": 9.6
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 9.6,
-   "end": 9.64,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 9.6,
-     "end": 9.64
-    }
-   ]
-  },
-  {
-   "text": "لما",
-   "start": 9.64,
-   "end": 9.84,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ل",
-     "start": 9.64,
-     "end": 9.74
-    },
-    {
-     "text": "م",
-     "start": 9.74,
-     "end": 9.78
-    },
-    {
-     "text": "ا",
-     "start": 9.78,
-     "end": 9.84
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 9.84,
-   "end": 9.88,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 9.84,
-     "end": 9.88
-    }
-   ]
-  },
-  {
-   "text": "تيجي",
-   "start": 9.88,
-   "end": 10.14,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ت",
-     "start": 9.88,
-     "end": 9.94
-    },
-    {
-     "text": "ي",
-     "start": 9.94,
-     "end": 10.02
-    },
-    {
-     "text": "ج",
-     "start": 10.02,
-     "end": 10.06
-    },
-    {
-     "text": "ي",
-     "start": 10.06,
-     "end": 10.14
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 10.14,
-   "end": 10.2,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 10.14,
-     "end": 10.2
-    }
-   ]
-  },
-  {
-   "text": "تواجه",
-   "start": 10.2,
-   "end": 10.56,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ت",
-     "start": 10.2,
-     "end": 10.26
-    },
-    {
-     "text": "و",
-     "start": 10.26,
-     "end": 10.32
-    },
-    {
-     "text": "ا",
-     "start": 10.32,
-     "end": 10.4
-    },
-    {
-     "text": "ج",
-     "start": 10.4,
-     "end": 10.5
-    },
-    {
-     "text": "ه",
-     "start": 10.5,
-     "end": 10.56
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 10.56,
-   "end": 10.62,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 10.56,
-     "end": 10.62
+     "end": 9.3
     }
    ]
   },
   {
    "text": "سوق",
-   "start": 10.62,
-   "end": 10.8,
+   "start": 9.3,
+   "end": 9.46,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "س",
-     "start": 10.62,
-     "end": 10.66
+     "start": 9.3,
+     "end": 9.34
     },
     {
      "text": "و",
-     "start": 10.66,
-     "end": 10.78
+     "start": 9.34,
+     "end": 9.42
     },
     {
      "text": "ق",
-     "start": 10.78,
-     "end": 10.8
+     "start": 9.42,
+     "end": 9.46
     }
    ]
   },
   {
    "text": " ",
-   "start": 10.8,
-   "end": 10.86,
+   "start": 9.46,
+   "end": 9.48,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 10.8,
-     "end": 10.86
+     "start": 9.46,
+     "end": 9.48
     }
    ]
   },
   {
    "text": "العمل",
-   "start": 10.86,
-   "end": 11.32,
+   "start": 9.48,
+   "end": 9.92,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 10.86,
-     "end": 10.88
+     "start": 9.48,
+     "end": 9.54
     },
     {
      "text": "ل",
-     "start": 10.88,
-     "end": 10.96
+     "start": 9.54,
+     "end": 9.6
     },
     {
      "text": "ع",
-     "start": 10.96,
-     "end": 11.08
+     "start": 9.6,
+     "end": 9.7
     },
     {
      "text": "م",
-     "start": 11.08,
-     "end": 11.24
+     "start": 9.7,
+     "end": 9.84
     },
     {
      "text": "ل",
-     "start": 11.24,
-     "end": 11.32
+     "start": 9.84,
+     "end": 9.92
     }
    ]
   },
   {
    "text": " ",
-   "start": 11.32,
-   "end": 11.76,
+   "start": 9.92,
+   "end": 10.22,
    "type": "spacing",
-   "logprob": -0.4,
+   "logprob": -0.36,
    "characters": [
     {
      "text": " ",
-     "start": 11.32,
-     "end": 11.76
+     "start": 9.92,
+     "end": 10.22
     }
    ]
   },
   {
    "text": "بتكتشف",
-   "start": 11.78,
-   "end": 12.54,
+   "start": 10.32,
+   "end": 11.0,
    "type": "word",
-   "logprob": -0.13,
+   "logprob": -0.12,
    "characters": [
     {
      "text": "ب",
-     "start": 11.78,
-     "end": 11.88
+     "start": 10.32,
+     "end": 10.4
     },
     {
      "text": "ت",
-     "start": 11.88,
-     "end": 12.0
+     "start": 10.4,
+     "end": 10.5
     },
     {
      "text": "ك",
-     "start": 12.0,
-     "end": 12.1
+     "start": 10.52,
+     "end": 10.6
     },
     {
      "text": "ت",
-     "start": 12.1,
-     "end": 12.26
+     "start": 10.6,
+     "end": 10.76
     },
     {
      "text": "ش",
-     "start": 12.26,
-     "end": 12.48
+     "start": 10.76,
+     "end": 10.94
     },
     {
      "text": "ف",
-     "start": 12.48,
-     "end": 12.54
+     "start": 10.94,
+     "end": 11.0
     }
    ]
   },
   {
    "text": " ",
-   "start": 12.54,
-   "end": 12.6,
+   "start": 11.0,
+   "end": 11.06,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 12.54,
-     "end": 12.6
+     "start": 11.0,
+     "end": 11.06
     }
    ]
   },
   {
    "text": "إنها",
-   "start": 12.6,
-   "end": 12.8,
+   "start": 11.06,
+   "end": 11.24,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "إ",
-     "start": 12.6,
-     "end": 12.66
+     "start": 11.06,
+     "end": 11.12
     },
     {
      "text": "ن",
-     "start": 12.66,
-     "end": 12.72
+     "start": 11.12,
+     "end": 11.16
     },
     {
      "text": "ه",
-     "start": 12.72,
-     "end": 12.76
+     "start": 11.16,
+     "end": 11.2
     },
     {
      "text": "ا",
-     "start": 12.76,
-     "end": 12.8
+     "start": 11.2,
+     "end": 11.24
     }
    ]
   },
   {
    "text": " ",
-   "start": 12.8,
-   "end": 12.86,
+   "start": 11.24,
+   "end": 11.28,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 12.8,
-     "end": 12.86
+     "start": 11.24,
+     "end": 11.28
     }
    ]
   },
   {
-   "text": "لسا",
-   "start": 12.86,
-   "end": 13.3,
+   "text": "لسه",
+   "start": 11.28,
+   "end": 11.7,
    "type": "word",
-   "logprob": -0.41,
+   "logprob": -0.28,
    "characters": [
     {
      "text": "ل",
-     "start": 12.86,
-     "end": 13.02
+     "start": 11.28,
+     "end": 11.44
     },
     {
      "text": "س",
-     "start": 13.1,
-     "end": 13.22
+     "start": 11.44,
+     "end": 11.62
     },
     {
-     "text": "ا",
-     "start": 13.22,
-     "end": 13.3
+     "text": "ه",
+     "start": 11.66,
+     "end": 11.7
     }
    ]
   },
   {
    "text": " ",
-   "start": 13.3,
-   "end": 13.6,
+   "start": 11.7,
+   "end": 11.96,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 13.3,
-     "end": 13.6
+     "start": 11.7,
+     "end": 11.96
     }
    ]
   },
   {
    "text": "مو",
-   "start": 13.6,
-   "end": 13.78,
+   "start": 11.96,
+   "end": 12.12,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 13.6,
-     "end": 13.66
+     "start": 11.96,
+     "end": 12.02
     },
     {
      "text": "و",
-     "start": 13.66,
-     "end": 13.78
+     "start": 12.02,
+     "end": 12.12
     }
    ]
   },
   {
    "text": " ",
-   "start": 13.78,
-   "end": 13.84,
+   "start": 12.12,
+   "end": 12.18,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 13.78,
-     "end": 13.84
+     "start": 12.12,
+     "end": 12.18
     }
    ]
   },
   {
    "text": "جاهزة؟",
-   "start": 13.84,
-   "end": 14.26,
+   "start": 12.18,
+   "end": 12.56,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ج",
-     "start": 13.84,
-     "end": 13.92
+     "start": 12.18,
+     "end": 12.26
     },
     {
      "text": "ا",
-     "start": 13.92,
-     "end": 14.0
+     "start": 12.26,
+     "end": 12.32
     },
     {
      "text": "ه",
-     "start": 14.0,
-     "end": 14.12
+     "start": 12.32,
+     "end": 12.44
     },
     {
      "text": "ز",
-     "start": 14.12,
-     "end": 14.24
+     "start": 12.44,
+     "end": 12.54
     },
     {
      "text": "ة",
-     "start": 14.24,
-     "end": 14.26
+     "start": 12.54,
+     "end": 12.56
     },
     {
      "text": "؟",
-     "start": 14.26,
-     "end": 14.26
+     "start": 12.56,
+     "end": 12.56
     }
    ]
   },
   {
    "text": " ",
-   "start": 14.26,
-   "end": 14.92,
+   "start": 12.56,
+   "end": 13.06,
    "type": "spacing",
    "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 14.26,
-     "end": 14.92
+     "start": 12.56,
+     "end": 13.06
     }
    ]
   },
   {
    "text": "وليه",
-   "start": 14.92,
-   "end": 15.12,
+   "start": 13.06,
+   "end": 13.24,
    "type": "word",
-   "logprob": 0.0,
+   "logprob": -0.01,
    "characters": [
     {
      "text": "و",
-     "start": 14.92,
-     "end": 15.0
+     "start": 13.06,
+     "end": 13.12
     },
     {
      "text": "ل",
-     "start": 15.0,
-     "end": 15.04
+     "start": 13.12,
+     "end": 13.16
     },
     {
      "text": "ي",
-     "start": 15.04,
-     "end": 15.1
+     "start": 13.16,
+     "end": 13.22
     },
     {
      "text": "ه",
-     "start": 15.1,
-     "end": 15.12
+     "start": 13.22,
+     "end": 13.24
     }
    ]
   },
   {
    "text": " ",
-   "start": 15.12,
-   "end": 15.14,
+   "start": 13.24,
+   "end": 13.3,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 15.12,
-     "end": 15.14
+     "start": 13.24,
+     "end": 13.3
     }
    ]
   },
   {
    "text": "التعليم",
-   "start": 15.18,
-   "end": 15.82,
+   "start": 13.3,
+   "end": 13.88,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 15.18,
-     "end": 15.18
+     "start": 13.3,
+     "end": 13.32
     },
     {
      "text": "ل",
-     "start": 15.18,
-     "end": 15.24
+     "start": 13.32,
+     "end": 13.36
     },
     {
      "text": "ت",
-     "start": 15.24,
-     "end": 15.34
+     "start": 13.36,
+     "end": 13.44
     },
     {
      "text": "ع",
-     "start": 15.34,
-     "end": 15.44
+     "start": 13.44,
+     "end": 13.54
     },
     {
      "text": "ل",
-     "start": 15.44,
-     "end": 15.52
+     "start": 13.54,
+     "end": 13.6
     },
     {
      "text": "ي",
-     "start": 15.52,
-     "end": 15.76
+     "start": 13.6,
+     "end": 13.82
     },
     {
      "text": "م",
-     "start": 15.76,
-     "end": 15.82
+     "start": 13.82,
+     "end": 13.88
     }
    ]
   },
   {
    "text": " ",
-   "start": 15.82,
-   "end": 15.94,
+   "start": 13.88,
+   "end": 14.0,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 15.82,
-     "end": 15.94
+     "start": 13.88,
+     "end": 14.0
     }
    ]
   },
   {
    "text": "صار",
-   "start": 15.94,
-   "end": 16.12,
+   "start": 14.0,
+   "end": 14.14,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ص",
-     "start": 15.94,
-     "end": 16.02
+     "start": 14.0,
+     "end": 14.06
     },
     {
      "text": "ا",
-     "start": 16.02,
-     "end": 16.059
+     "start": 14.06,
+     "end": 14.1
     },
     {
      "text": "ر",
-     "start": 16.059,
-     "end": 16.12
+     "start": 14.1,
+     "end": 14.14
     }
    ]
   },
   {
    "text": " ",
-   "start": 16.12,
-   "end": 16.16,
+   "start": 14.14,
+   "end": 14.18,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 16.12,
-     "end": 16.16
+     "start": 14.14,
+     "end": 14.18
     }
    ]
   },
   {
    "text": "عبارة",
-   "start": 16.16,
-   "end": 16.52,
+   "start": 14.18,
+   "end": 14.52,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ع",
-     "start": 16.16,
-     "end": 16.26
+     "start": 14.18,
+     "end": 14.28
     },
     {
      "text": "ب",
-     "start": 16.26,
-     "end": 16.32
+     "start": 14.28,
+     "end": 14.34
     },
     {
      "text": "ا",
-     "start": 16.32,
-     "end": 16.42
+     "start": 14.34,
+     "end": 14.42
     },
     {
      "text": "ر",
-     "start": 16.42,
-     "end": 16.48
+     "start": 14.42,
+     "end": 14.46
     },
     {
      "text": "ة",
-     "start": 16.48,
-     "end": 16.52
+     "start": 14.46,
+     "end": 14.52
     }
    ]
   },
   {
    "text": " ",
-   "start": 16.52,
-   "end": 16.58,
+   "start": 14.52,
+   "end": 14.58,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 16.52,
-     "end": 16.58
+     "start": 14.52,
+     "end": 14.58
     }
    ]
   },
   {
    "text": "عن",
-   "start": 16.58,
-   "end": 16.74,
+   "start": 14.58,
+   "end": 14.72,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ع",
-     "start": 16.58,
-     "end": 16.66
+     "start": 14.58,
+     "end": 14.66
     },
     {
      "text": "ن",
-     "start": 16.66,
-     "end": 16.74
+     "start": 14.66,
+     "end": 14.72
     }
    ]
   },
   {
    "text": " ",
-   "start": 16.74,
-   "end": 16.82,
+   "start": 14.72,
+   "end": 14.8,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 16.74,
-     "end": 16.82
+     "start": 14.72,
+     "end": 14.8
     }
    ]
   },
   {
    "text": "ساعات",
-   "start": 16.82,
-   "end": 17.26,
+   "start": 14.8,
+   "end": 15.18,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "س",
-     "start": 16.82,
-     "end": 16.92
+     "start": 14.8,
+     "end": 14.88
     },
     {
      "text": "ا",
-     "start": 16.92,
-     "end": 17.0
+     "start": 14.88,
+     "end": 14.94
     },
     {
      "text": "ع",
-     "start": 17.0,
-     "end": 17.04
+     "start": 14.94,
+     "end": 15.0
     },
     {
      "text": "ا",
-     "start": 17.04,
-     "end": 17.2
+     "start": 15.0,
+     "end": 15.14
     },
     {
      "text": "ت",
-     "start": 17.2,
-     "end": 17.26
+     "start": 15.14,
+     "end": 15.18
     }
    ]
   },
   {
    "text": " ",
-   "start": 17.26,
-   "end": 17.32,
+   "start": 15.18,
+   "end": 15.26,
    "type": "spacing",
-   "logprob": -0.02,
+   "logprob": -0.04,
    "characters": [
     {
      "text": " ",
-     "start": 17.26,
-     "end": 17.32
+     "start": 15.18,
+     "end": 15.26
     }
    ]
   },
   {
    "text": "فيديو،",
-   "start": 17.32,
-   "end": 17.86,
+   "start": 15.26,
+   "end": 15.72,
    "type": "word",
-   "logprob": -0.02,
+   "logprob": -0.03,
    "characters": [
     {
      "text": "ف",
-     "start": 17.32,
-     "end": 17.4
+     "start": 15.26,
+     "end": 15.32
     },
     {
      "text": "ي",
-     "start": 17.4,
-     "end": 17.58
+     "start": 15.32,
+     "end": 15.48
     },
     {
      "text": "د",
-     "start": 17.58,
-     "end": 17.66
+     "start": 15.48,
+     "end": 15.54
     },
     {
      "text": "ي",
-     "start": 17.66,
-     "end": 17.76
+     "start": 15.54,
+     "end": 15.64
     },
     {
      "text": "و",
-     "start": 17.76,
-     "end": 17.86
+     "start": 15.64,
+     "end": 15.72
     },
     {
      "text": "،",
-     "start": 17.86,
+     "start": 15.72,
+     "end": 15.72
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 15.72,
+   "end": 15.82,
+   "type": "spacing",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": " ",
+     "start": 15.72,
+     "end": 15.82
+    }
+   ]
+  },
+  {
+   "text": "امتحان،",
+   "start": 15.82,
+   "end": 16.6,
+   "type": "word",
+   "logprob": -0.05,
+   "characters": [
+    {
+     "text": "ا",
+     "start": 15.82,
+     "end": 15.9
+    },
+    {
+     "text": "م",
+     "start": 15.9,
+     "end": 16.0
+    },
+    {
+     "text": "ت",
+     "start": 16.0,
+     "end": 16.18
+    },
+    {
+     "text": "ح",
+     "start": 16.18,
+     "end": 16.28
+    },
+    {
+     "text": "ا",
+     "start": 16.28,
+     "end": 16.58
+    },
+    {
+     "text": "ن",
+     "start": 16.58,
+     "end": 16.6
+    },
+    {
+     "text": "،",
+     "start": 16.6,
+     "end": 16.6
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 16.6,
+   "end": 16.66,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 16.6,
+     "end": 16.66
+    }
+   ]
+  },
+  {
+   "text": "وشهادة",
+   "start": 16.66,
+   "end": 17.28,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "و",
+     "start": 16.66,
+     "end": 16.76
+    },
+    {
+     "text": "ش",
+     "start": 16.76,
+     "end": 16.9
+    },
+    {
+     "text": "ه",
+     "start": 16.9,
+     "end": 16.98
+    },
+    {
+     "text": "ا",
+     "start": 16.98,
+     "end": 17.14
+    },
+    {
+     "text": "د",
+     "start": 17.14,
+     "end": 17.24
+    },
+    {
+     "text": "ة",
+     "start": 17.24,
+     "end": 17.28
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 17.28,
+   "end": 17.64,
+   "type": "spacing",
+   "logprob": -0.53,
+   "characters": [
+    {
+     "text": " ",
+     "start": 17.28,
+     "end": 17.64
+    }
+   ]
+  },
+  {
+   "text": "بدل",
+   "start": 17.64,
+   "end": 17.86,
+   "type": "word",
+   "logprob": -0.53,
+   "characters": [
+    {
+     "text": "ب",
+     "start": 17.64,
+     "end": 17.72
+    },
+    {
+     "text": "د",
+     "start": 17.72,
+     "end": 17.82
+    },
+    {
+     "text": "ل",
+     "start": 17.82,
      "end": 17.86
     }
    ]
@@ -1514,3063 +1668,2909 @@
   {
    "text": " ",
    "start": 17.86,
-   "end": 17.96,
+   "end": 17.9,
    "type": "spacing",
-   "logprob": -0.01,
+   "logprob": 0.0,
    "characters": [
     {
      "text": " ",
      "start": 17.86,
-     "end": 17.96
-    }
-   ]
-  },
-  {
-   "text": "امتحان،",
-   "start": 17.96,
-   "end": 18.82,
-   "type": "word",
-   "logprob": -0.06,
-   "characters": [
-    {
-     "text": "ا",
-     "start": 17.96,
-     "end": 18.04
-    },
-    {
-     "text": "م",
-     "start": 18.04,
-     "end": 18.16
-    },
-    {
-     "text": "ت",
-     "start": 18.16,
-     "end": 18.34
-    },
-    {
-     "text": "ح",
-     "start": 18.34,
-     "end": 18.46
-    },
-    {
-     "text": "ا",
-     "start": 18.46,
-     "end": 18.8
-    },
-    {
-     "text": "ن",
-     "start": 18.8,
-     "end": 18.82
-    },
-    {
-     "text": "،",
-     "start": 18.82,
-     "end": 18.82
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 18.82,
-   "end": 18.88,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 18.82,
-     "end": 18.88
-    }
-   ]
-  },
-  {
-   "text": "وشهادة،",
-   "start": 18.88,
-   "end": 19.54,
-   "type": "word",
-   "logprob": -0.08,
-   "characters": [
-    {
-     "text": "و",
-     "start": 18.88,
-     "end": 18.98
-    },
-    {
-     "text": "ش",
-     "start": 18.98,
-     "end": 19.14
-    },
-    {
-     "text": "ه",
-     "start": 19.14,
-     "end": 19.22
-    },
-    {
-     "text": "ا",
-     "start": 19.22,
-     "end": 19.4
-    },
-    {
-     "text": "د",
-     "start": 19.4,
-     "end": 19.52
-    },
-    {
-     "text": "ة",
-     "start": 19.52,
-     "end": 19.54
-    },
-    {
-     "text": "،",
-     "start": 19.54,
-     "end": 19.54
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 19.54,
-   "end": 20.04,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 19.54,
-     "end": 20.04
-    }
-   ]
-  },
-  {
-   "text": "بدل",
-   "start": 20.04,
-   "end": 20.28,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ب",
-     "start": 20.04,
-     "end": 20.12
-    },
-    {
-     "text": "د",
-     "start": 20.12,
-     "end": 20.24
-    },
-    {
-     "text": "ل",
-     "start": 20.24,
-     "end": 20.28
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 20.28,
-   "end": 20.32,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 20.28,
-     "end": 20.32
+     "end": 17.9
     }
    ]
   },
   {
    "text": "ما",
-   "start": 20.32,
-   "end": 20.38,
+   "start": 17.9,
+   "end": 17.96,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 20.32,
-     "end": 20.36
+     "start": 17.9,
+     "end": 17.92
     },
     {
      "text": "ا",
-     "start": 20.36,
-     "end": 20.38
+     "start": 17.92,
+     "end": 17.96
     }
    ]
   },
   {
    "text": " ",
-   "start": 20.38,
-   "end": 20.44,
+   "start": 17.96,
+   "end": 18.0,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 20.38,
-     "end": 20.44
+     "start": 17.96,
+     "end": 18.0
     }
    ]
   },
   {
    "text": "يكون",
-   "start": 20.44,
-   "end": 21.06,
+   "start": 18.0,
+   "end": 18.56,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ي",
-     "start": 20.44,
-     "end": 20.54
+     "start": 18.0,
+     "end": 18.1
     },
     {
      "text": "ك",
-     "start": 20.54,
-     "end": 20.64
+     "start": 18.1,
+     "end": 18.2
     },
     {
      "text": "و",
-     "start": 20.64,
-     "end": 20.88
+     "start": 18.2,
+     "end": 18.4
     },
     {
      "text": "ن",
-     "start": 20.88,
-     "end": 21.06
+     "start": 18.4,
+     "end": 18.56
     }
    ]
   },
   {
    "text": " ",
-   "start": 21.06,
-   "end": 21.14,
+   "start": 18.56,
+   "end": 18.62,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 21.06,
-     "end": 21.14
+     "start": 18.56,
+     "end": 18.62
     }
    ]
   },
   {
    "text": "تجربة",
-   "start": 21.14,
-   "end": 21.64,
+   "start": 18.62,
+   "end": 19.08,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 21.14,
-     "end": 21.28
+     "start": 18.62,
+     "end": 18.76
     },
     {
      "text": "ج",
-     "start": 21.38,
-     "end": 21.4
+     "start": 18.76,
+     "end": 18.88
     },
     {
      "text": "ر",
-     "start": 21.4,
-     "end": 21.52
+     "start": 18.88,
+     "end": 18.98
     },
     {
      "text": "ب",
-     "start": 21.52,
-     "end": 21.58
+     "start": 18.98,
+     "end": 19.04
     },
     {
      "text": "ة",
-     "start": 21.58,
-     "end": 21.64
+     "start": 19.04,
+     "end": 19.08
     }
    ]
   },
   {
    "text": " ",
-   "start": 21.64,
-   "end": 21.66,
+   "start": 19.08,
+   "end": 19.12,
+   "type": "spacing",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": " ",
+     "start": 19.08,
+     "end": 19.12
+    }
+   ]
+  },
+  {
+   "text": "بتغير",
+   "start": 19.12,
+   "end": 19.58,
+   "type": "word",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": "ب",
+     "start": 19.12,
+     "end": 19.22
+    },
+    {
+     "text": "ت",
+     "start": 19.22,
+     "end": 19.3
+    },
+    {
+     "text": "غ",
+     "start": 19.3,
+     "end": 19.44
+    },
+    {
+     "text": "ي",
+     "start": 19.44,
+     "end": 19.54
+    },
+    {
+     "text": "ر",
+     "start": 19.54,
+     "end": 19.58
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 19.58,
+   "end": 19.62,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
+     "start": 19.58,
+     "end": 19.62
+    }
+   ]
+  },
+  {
+   "text": "من",
+   "start": 19.62,
+   "end": 19.72,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "م",
+     "start": 19.62,
+     "end": 19.68
+    },
+    {
+     "text": "ن",
+     "start": 19.68,
+     "end": 19.72
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 19.72,
+   "end": 19.78,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 19.72,
+     "end": 19.78
+    }
+   ]
+  },
+  {
+   "text": "قدراتك؟",
+   "start": 19.78,
+   "end": 20.22,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ق",
+     "start": 19.78,
+     "end": 19.86
+    },
+    {
+     "text": "د",
+     "start": 19.86,
+     "end": 19.92
+    },
+    {
+     "text": "ر",
+     "start": 19.92,
+     "end": 19.98
+    },
+    {
+     "text": "ا",
+     "start": 19.98,
+     "end": 20.08
+    },
+    {
+     "text": "ت",
+     "start": 20.08,
+     "end": 20.18
+    },
+    {
+     "text": "ك",
+     "start": 20.18,
+     "end": 20.22
+    },
+    {
+     "text": "؟",
+     "start": 20.22,
+     "end": 20.22
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 20.22,
+   "end": 20.68,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 20.22,
+     "end": 20.68
+    }
+   ]
+  },
+  {
+   "text": "ومن",
+   "start": 20.7,
+   "end": 20.92,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "و",
+     "start": 20.7,
+     "end": 20.78
+    },
+    {
+     "text": "م",
+     "start": 20.78,
+     "end": 20.88
+    },
+    {
+     "text": "ن",
+     "start": 20.88,
+     "end": 20.92
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 20.92,
+   "end": 20.98,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 20.92,
+     "end": 20.98
+    }
+   ]
+  },
+  {
+   "text": "هون",
+   "start": 20.98,
+   "end": 21.4,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ه",
+     "start": 20.98,
+     "end": 21.1
+    },
+    {
+     "text": "و",
+     "start": 21.1,
+     "end": 21.32
+    },
+    {
+     "text": "ن",
+     "start": 21.32,
+     "end": 21.4
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 21.4,
+   "end": 21.44,
+   "type": "spacing",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": " ",
+     "start": 21.4,
+     "end": 21.44
+    }
+   ]
+  },
+  {
+   "text": "إجت",
+   "start": 21.44,
+   "end": 21.66,
+   "type": "word",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": "إ",
+     "start": 21.44,
+     "end": 21.52
+    },
+    {
+     "text": "ج",
+     "start": 21.52,
+     "end": 21.64
+    },
+    {
+     "text": "ت",
      "start": 21.64,
      "end": 21.66
     }
    ]
   },
   {
-   "text": "بتغير",
+   "text": " ",
    "start": 21.66,
-   "end": 22.18,
-   "type": "word",
-   "logprob": -0.01,
+   "end": 21.72,
+   "type": "spacing",
+   "logprob": 0.0,
    "characters": [
     {
-     "text": "ب",
+     "text": " ",
      "start": 21.66,
-     "end": 21.78
-    },
-    {
-     "text": "ت",
-     "start": 21.78,
-     "end": 21.86
-    },
-    {
-     "text": "غ",
-     "start": 21.86,
-     "end": 22.02
-    },
-    {
-     "text": "ي",
-     "start": 22.02,
-     "end": 22.14
-    },
-    {
-     "text": "ر",
-     "start": 22.14,
-     "end": 22.18
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 22.18,
-   "end": 22.22,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 22.18,
-     "end": 22.22
-    }
-   ]
-  },
-  {
-   "text": "من",
-   "start": 22.22,
-   "end": 22.34,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "م",
-     "start": 22.22,
-     "end": 22.28
-    },
-    {
-     "text": "ن",
-     "start": 22.28,
-     "end": 22.34
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 22.34,
-   "end": 22.4,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 22.34,
-     "end": 22.4
-    }
-   ]
-  },
-  {
-   "text": "قدراتك؟",
-   "start": 22.4,
-   "end": 22.86,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ق",
-     "start": 22.4,
-     "end": 22.48
-    },
-    {
-     "text": "د",
-     "start": 22.48,
-     "end": 22.54
-    },
-    {
-     "text": "ر",
-     "start": 22.54,
-     "end": 22.6
-    },
-    {
-     "text": "ا",
-     "start": 22.6,
-     "end": 22.72
-    },
-    {
-     "text": "ت",
-     "start": 22.72,
-     "end": 22.84
-    },
-    {
-     "text": "ك",
-     "start": 22.84,
-     "end": 22.86
-    },
-    {
-     "text": "؟",
-     "start": 22.86,
-     "end": 22.86
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 22.86,
-   "end": 22.88,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 22.86,
-     "end": 22.88
-    }
-   ]
-  },
-  {
-   "text": "ومن",
-   "start": 23.74,
-   "end": 23.98,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "و",
-     "start": 23.74,
-     "end": 23.82
-    },
-    {
-     "text": "م",
-     "start": 23.82,
-     "end": 23.92
-    },
-    {
-     "text": "ن",
-     "start": 23.92,
-     "end": 23.98
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 23.98,
-   "end": 24.04,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 23.98,
-     "end": 24.04
-    }
-   ]
-  },
-  {
-   "text": "هون",
-   "start": 24.04,
-   "end": 24.52,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ه",
-     "start": 24.04,
-     "end": 24.18
-    },
-    {
-     "text": "و",
-     "start": 24.18,
-     "end": 24.42
-    },
-    {
-     "text": "ن",
-     "start": 24.42,
-     "end": 24.52
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 24.52,
-   "end": 24.56,
-   "type": "spacing",
-   "logprob": -0.02,
-   "characters": [
-    {
-     "text": " ",
-     "start": 24.52,
-     "end": 24.56
-    }
-   ]
-  },
-  {
-   "text": "إجت",
-   "start": 24.56,
-   "end": 24.8,
-   "type": "word",
-   "logprob": -0.02,
-   "characters": [
-    {
-     "text": "إ",
-     "start": 24.56,
-     "end": 24.64
-    },
-    {
-     "text": "ج",
-     "start": 24.64,
-     "end": 24.76
-    },
-    {
-     "text": "ت",
-     "start": 24.76,
-     "end": 24.8
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 24.8,
-   "end": 24.86,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 24.8,
-     "end": 24.86
+     "end": 21.72
     }
    ]
   },
   {
    "text": "فكرة",
-   "start": 24.86,
-   "end": 25.26,
+   "start": 21.72,
+   "end": 22.08,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ف",
-     "start": 24.86,
-     "end": 24.96
+     "start": 21.72,
+     "end": 21.82
     },
     {
      "text": "ك",
-     "start": 24.96,
-     "end": 25.04
+     "start": 21.82,
+     "end": 21.88
     },
     {
      "text": "ر",
-     "start": 25.04,
-     "end": 25.1
+     "start": 21.88,
+     "end": 21.94
     },
     {
      "text": "ة",
-     "start": 25.18,
-     "end": 25.26
+     "start": 22.02,
+     "end": 22.08
     }
    ]
   },
   {
    "text": " ",
-   "start": 25.26,
-   "end": 25.3,
+   "start": 22.08,
+   "end": 22.14,
    "type": "spacing",
-   "logprob": -0.23,
+   "logprob": -0.15,
    "characters": [
     {
      "text": " ",
-     "start": 25.26,
-     "end": 25.3
+     "start": 22.08,
+     "end": 22.14
     }
    ]
   },
   {
    "text": "إيوان،",
-   "start": 25.3,
-   "end": 25.74,
+   "start": 22.14,
+   "end": 22.52,
    "type": "word",
-   "logprob": -0.17,
+   "logprob": -0.1,
    "characters": [
     {
      "text": "إ",
-     "start": 25.3,
-     "end": 25.38
+     "start": 22.14,
+     "end": 22.2
     },
     {
      "text": "ي",
-     "start": 25.38,
-     "end": 25.46
+     "start": 22.2,
+     "end": 22.28
     },
     {
      "text": "و",
-     "start": 25.46,
-     "end": 25.56
+     "start": 22.28,
+     "end": 22.34
     },
     {
      "text": "ا",
-     "start": 25.56,
-     "end": 25.7
+     "start": 22.34,
+     "end": 22.48
     },
     {
      "text": "ن",
-     "start": 25.7,
-     "end": 25.74
+     "start": 22.48,
+     "end": 22.52
     },
     {
      "text": "،",
-     "start": 25.74,
-     "end": 25.74
+     "start": 22.52,
+     "end": 22.52
     }
    ]
   },
   {
    "text": " ",
-   "start": 25.74,
-   "end": 26.42,
+   "start": 22.52,
+   "end": 22.9,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 25.74,
-     "end": 26.42
+     "start": 22.52,
+     "end": 22.9
     }
    ]
   },
   {
    "text": "مو",
-   "start": 26.42,
-   "end": 26.54,
+   "start": 22.9,
+   "end": 23.0,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 26.42,
-     "end": 26.46
+     "start": 22.9,
+     "end": 22.94
     },
     {
      "text": "و",
-     "start": 26.46,
-     "end": 26.54
+     "start": 22.94,
+     "end": 23.0
     }
    ]
   },
   {
    "text": " ",
-   "start": 26.54,
-   "end": 26.58,
+   "start": 23.0,
+   "end": 23.06,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 26.54,
-     "end": 26.58
+     "start": 23.0,
+     "end": 23.06
     }
    ]
   },
   {
    "text": "عشان",
-   "start": 26.58,
-   "end": 26.94,
+   "start": 23.06,
+   "end": 23.38,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ع",
-     "start": 26.58,
-     "end": 26.74
+     "start": 23.06,
+     "end": 23.2
     },
     {
      "text": "ش",
-     "start": 26.74,
-     "end": 26.82
+     "start": 23.2,
+     "end": 23.28
     },
     {
      "text": "ا",
-     "start": 26.82,
-     "end": 26.92
+     "start": 23.28,
+     "end": 23.34
     },
     {
      "text": "ن",
-     "start": 26.92,
-     "end": 26.94
+     "start": 23.34,
+     "end": 23.38
     }
    ]
   },
   {
    "text": " ",
-   "start": 26.94,
+   "start": 23.38,
+   "end": 23.46,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 23.38,
+     "end": 23.46
+    }
+   ]
+  },
+  {
+   "text": "نضيف",
+   "start": 23.48,
+   "end": 24.02,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ن",
+     "start": 23.48,
+     "end": 23.56
+    },
+    {
+     "text": "ض",
+     "start": 23.56,
+     "end": 23.64
+    },
+    {
+     "text": "ي",
+     "start": 23.66,
+     "end": 23.9
+    },
+    {
+     "text": "ف",
+     "start": 23.9,
+     "end": 24.02
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 24.02,
+   "end": 24.1,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 24.02,
+     "end": 24.1
+    }
+   ]
+  },
+  {
+   "text": "دورة",
+   "start": 24.1,
+   "end": 24.38,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "د",
+     "start": 24.1,
+     "end": 24.2
+    },
+    {
+     "text": "و",
+     "start": 24.2,
+     "end": 24.28
+    },
+    {
+     "text": "ر",
+     "start": 24.28,
+     "end": 24.32
+    },
+    {
+     "text": "ة",
+     "start": 24.32,
+     "end": 24.38
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 24.38,
+   "end": 24.44,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 24.38,
+     "end": 24.44
+    }
+   ]
+  },
+  {
+   "text": "جديدة",
+   "start": 24.44,
+   "end": 24.88,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ج",
+     "start": 24.44,
+     "end": 24.52
+    },
+    {
+     "text": "د",
+     "start": 24.52,
+     "end": 24.6
+    },
+    {
+     "text": "ي",
+     "start": 24.62,
+     "end": 24.74
+    },
+    {
+     "text": "د",
+     "start": 24.74,
+     "end": 24.8
+    },
+    {
+     "text": "ة",
+     "start": 24.8,
+     "end": 24.88
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 24.88,
+   "end": 24.94,
+   "type": "spacing",
+   "logprob": -0.01,
+   "characters": [
+    {
+     "text": " ",
+     "start": 24.88,
+     "end": 24.94
+    }
+   ]
+  },
+  {
+   "text": "لقائمة",
+   "start": 24.94,
+   "end": 25.44,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ل",
+     "start": 24.94,
+     "end": 25.08
+    },
+    {
+     "text": "ق",
+     "start": 25.1,
+     "end": 25.16
+    },
+    {
+     "text": "ا",
+     "start": 25.16,
+     "end": 25.22
+    },
+    {
+     "text": "ئ",
+     "start": 25.22,
+     "end": 25.3
+    },
+    {
+     "text": "م",
+     "start": 25.3,
+     "end": 25.34
+    },
+    {
+     "text": "ة",
+     "start": 25.34,
+     "end": 25.44
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 25.44,
+   "end": 25.48,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 25.44,
+     "end": 25.48
+    }
+   ]
+  },
+  {
+   "text": "دوراتك،",
+   "start": 25.48,
+   "end": 26.06,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "د",
+     "start": 25.48,
+     "end": 25.58
+    },
+    {
+     "text": "و",
+     "start": 25.58,
+     "end": 25.64
+    },
+    {
+     "text": "ر",
+     "start": 25.64,
+     "end": 25.7
+    },
+    {
+     "text": "ا",
+     "start": 25.7,
+     "end": 25.84
+    },
+    {
+     "text": "ت",
+     "start": 25.86,
+     "end": 26.02
+    },
+    {
+     "text": "ك",
+     "start": 26.02,
+     "end": 26.06
+    },
+    {
+     "text": "،",
+     "start": 26.06,
+     "end": 26.06
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 26.06,
+   "end": 26.44,
+   "type": "spacing",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": " ",
+     "start": 26.06,
+     "end": 26.44
+    }
+   ]
+  },
+  {
+   "text": "لكن",
+   "start": 26.46,
+   "end": 26.96,
+   "type": "word",
+   "logprob": 0.0,
+   "characters": [
+    {
+     "text": "ل",
+     "start": 26.46,
+     "end": 26.68
+    },
+    {
+     "text": "ك",
+     "start": 26.68,
+     "end": 26.86
+    },
+    {
+     "text": "ن",
+     "start": 26.86,
+     "end": 26.96
+    }
+   ]
+  },
+  {
+   "text": " ",
+   "start": 26.96,
    "end": 27.04,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 26.94,
+     "start": 26.96,
      "end": 27.04
     }
    ]
   },
   {
-   "text": "نضيف",
-   "start": 27.06,
-   "end": 27.64,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ن",
-     "start": 27.06,
-     "end": 27.14
-    },
-    {
-     "text": "ض",
-     "start": 27.14,
-     "end": 27.24
-    },
-    {
-     "text": "ي",
-     "start": 27.24,
-     "end": 27.52
-    },
-    {
-     "text": "ف",
-     "start": 27.52,
-     "end": 27.64
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 27.64,
-   "end": 27.72,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 27.64,
-     "end": 27.72
-    }
-   ]
-  },
-  {
-   "text": "دورة",
-   "start": 27.72,
-   "end": 28.06,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "د",
-     "start": 27.72,
-     "end": 27.84
-    },
-    {
-     "text": "و",
-     "start": 27.84,
-     "end": 27.94
-    },
-    {
-     "text": "ر",
-     "start": 27.94,
-     "end": 27.98
-    },
-    {
-     "text": "ة",
-     "start": 28.0,
-     "end": 28.06
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 28.06,
-   "end": 28.12,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 28.06,
-     "end": 28.12
-    }
-   ]
-  },
-  {
-   "text": "جديدة",
-   "start": 28.12,
-   "end": 28.6,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ج",
-     "start": 28.12,
-     "end": 28.2
-    },
-    {
-     "text": "د",
-     "start": 28.2,
-     "end": 28.3
-    },
-    {
-     "text": "ي",
-     "start": 28.3,
-     "end": 28.44
-    },
-    {
-     "text": "د",
-     "start": 28.44,
-     "end": 28.46
-    },
-    {
-     "text": "ة",
-     "start": 28.52,
-     "end": 28.6
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 28.6,
-   "end": 28.66,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 28.6,
-     "end": 28.66
-    }
-   ]
-  },
-  {
-   "text": "لقائمة",
-   "start": 28.66,
-   "end": 29.2,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ل",
-     "start": 28.66,
-     "end": 28.82
-    },
-    {
-     "text": "ق",
-     "start": 28.82,
-     "end": 28.9
-    },
-    {
-     "text": "ا",
-     "start": 28.9,
-     "end": 28.98
-    },
-    {
-     "text": "ئ",
-     "start": 28.98,
-     "end": 29.06
-    },
-    {
-     "text": "م",
-     "start": 29.06,
-     "end": 29.1
-    },
-    {
-     "text": "ة",
-     "start": 29.1,
-     "end": 29.2
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 29.2,
-   "end": 29.26,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 29.2,
-     "end": 29.26
-    }
-   ]
-  },
-  {
-   "text": "دوراتك،",
-   "start": 29.26,
-   "end": 29.9,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "د",
-     "start": 29.26,
-     "end": 29.36
-    },
-    {
-     "text": "و",
-     "start": 29.36,
-     "end": 29.44
-    },
-    {
-     "text": "ر",
-     "start": 29.44,
-     "end": 29.5
-    },
-    {
-     "text": "ا",
-     "start": 29.5,
-     "end": 29.66
-    },
-    {
-     "text": "ت",
-     "start": 29.66,
-     "end": 29.86
-    },
-    {
-     "text": "ك",
-     "start": 29.88,
-     "end": 29.9
-    },
-    {
-     "text": "،",
-     "start": 29.9,
-     "end": 29.9
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 29.9,
-   "end": 30.48,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 29.9,
-     "end": 30.48
-    }
-   ]
-  },
-  {
-   "text": "لكن",
-   "start": 30.48,
-   "end": 31.04,
-   "type": "word",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": "ل",
-     "start": 30.48,
-     "end": 30.72
-    },
-    {
-     "text": "ك",
-     "start": 30.72,
-     "end": 30.94
-    },
-    {
-     "text": "ن",
-     "start": 30.94,
-     "end": 31.04
-    }
-   ]
-  },
-  {
-   "text": " ",
-   "start": 31.04,
-   "end": 31.12,
-   "type": "spacing",
-   "logprob": 0.0,
-   "characters": [
-    {
-     "text": " ",
-     "start": 31.04,
-     "end": 31.12
-    }
-   ]
-  },
-  {
    "text": "عشان",
-   "start": 31.12,
-   "end": 31.46,
+   "start": 27.04,
+   "end": 27.34,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ع",
-     "start": 31.12,
-     "end": 31.24
+     "start": 27.04,
+     "end": 27.14
     },
     {
      "text": "ش",
-     "start": 31.24,
-     "end": 31.32
+     "start": 27.16,
+     "end": 27.22
     },
     {
      "text": "ا",
-     "start": 31.32,
-     "end": 31.42
+     "start": 27.22,
+     "end": 27.3
     },
     {
      "text": "ن",
-     "start": 31.42,
-     "end": 31.46
+     "start": 27.3,
+     "end": 27.34
     }
    ]
   },
   {
    "text": " ",
-   "start": 31.46,
-   "end": 31.52,
+   "start": 27.34,
+   "end": 27.4,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 31.46,
-     "end": 31.52
+     "start": 27.34,
+     "end": 27.4
     }
    ]
   },
   {
    "text": "نبني",
-   "start": 31.52,
-   "end": 32.0,
+   "start": 27.4,
+   "end": 27.82,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ن",
-     "start": 31.52,
-     "end": 31.66
+     "start": 27.4,
+     "end": 27.52
     },
     {
      "text": "ب",
-     "start": 31.66,
-     "end": 31.76
+     "start": 27.52,
+     "end": 27.62
     },
     {
      "text": "ن",
-     "start": 31.78,
-     "end": 31.84
+     "start": 27.62,
+     "end": 27.68
     },
     {
      "text": "ي",
-     "start": 31.84,
-     "end": 32.0
+     "start": 27.7,
+     "end": 27.82
     }
    ]
   },
   {
    "text": " ",
-   "start": 32.0,
-   "end": 32.08,
+   "start": 27.82,
+   "end": 27.9,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 32.0,
-     "end": 32.08
+     "start": 27.82,
+     "end": 27.9
     }
    ]
   },
   {
    "text": "تجربة",
-   "start": 32.08,
-   "end": 32.8,
+   "start": 27.9,
+   "end": 28.54,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 32.08,
-     "end": 32.24
+     "start": 27.9,
+     "end": 28.04
     },
     {
      "text": "ج",
-     "start": 32.24,
-     "end": 32.38
+     "start": 28.04,
+     "end": 28.18
     },
     {
      "text": "ر",
-     "start": 32.38,
-     "end": 32.56
+     "start": 28.18,
+     "end": 28.32
     },
     {
      "text": "ب",
-     "start": 32.56,
-     "end": 32.64
+     "start": 28.32,
+     "end": 28.42
     },
     {
      "text": "ة",
-     "start": 32.64,
-     "end": 32.8
+     "start": 28.42,
+     "end": 28.54
     }
    ]
   },
   {
    "text": " ",
-   "start": 32.8,
-   "end": 32.86,
+   "start": 28.54,
+   "end": 28.6,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 32.8,
-     "end": 32.86
+     "start": 28.54,
+     "end": 28.6
     }
    ]
   },
   {
    "text": "مختلفة",
-   "start": 32.86,
-   "end": 33.52,
+   "start": 28.6,
+   "end": 29.24,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 32.86,
-     "end": 32.98
+     "start": 28.6,
+     "end": 28.72
     },
     {
      "text": "خ",
-     "start": 32.98,
-     "end": 33.08
+     "start": 28.72,
+     "end": 28.82
     },
     {
      "text": "ت",
-     "start": 33.08,
-     "end": 33.2
+     "start": 28.82,
+     "end": 28.92
     },
     {
      "text": "ل",
-     "start": 33.2,
-     "end": 33.34
+     "start": 28.92,
+     "end": 29.06
     },
     {
      "text": "ف",
-     "start": 33.34,
-     "end": 33.42
+     "start": 29.06,
+     "end": 29.12
     },
     {
      "text": "ة",
-     "start": 33.44,
-     "end": 33.52
+     "start": 29.12,
+     "end": 29.24
     }
    ]
   },
   {
    "text": " ",
-   "start": 33.52,
-   "end": 34.12,
+   "start": 29.24,
+   "end": 29.58,
    "type": "spacing",
-   "logprob": -0.68,
+   "logprob": -0.24,
    "characters": [
     {
      "text": " ",
-     "start": 33.52,
-     "end": 34.12
+     "start": 29.24,
+     "end": 29.58
     }
    ]
   },
   {
    "text": "تبدأ",
-   "start": 34.12,
-   "end": 34.5,
+   "start": 29.58,
+   "end": 29.94,
    "type": "word",
-   "logprob": -0.34,
+   "logprob": -0.12,
    "characters": [
     {
      "text": "ت",
-     "start": 34.12,
-     "end": 34.24
+     "start": 29.58,
+     "end": 29.7
     },
     {
      "text": "ب",
-     "start": 34.24,
-     "end": 34.34
+     "start": 29.7,
+     "end": 29.78
     },
     {
      "text": "د",
-     "start": 34.34,
-     "end": 34.42
+     "start": 29.78,
+     "end": 29.86
     },
     {
      "text": "أ",
-     "start": 34.42,
-     "end": 34.5
+     "start": 29.86,
+     "end": 29.94
     }
    ]
   },
   {
    "text": " ",
-   "start": 34.5,
-   "end": 34.56,
+   "start": 29.94,
+   "end": 30.0,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 34.5,
-     "end": 34.56
+     "start": 29.94,
+     "end": 30.0
     }
    ]
   },
   {
    "text": "من",
-   "start": 34.56,
-   "end": 34.72,
+   "start": 30.0,
+   "end": 30.14,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 34.56,
-     "end": 34.64
+     "start": 30.0,
+     "end": 30.06
     },
     {
      "text": "ن",
-     "start": 34.64,
-     "end": 34.72
+     "start": 30.06,
+     "end": 30.14
     }
    ]
   },
   {
    "text": " ",
-   "start": 34.72,
-   "end": 34.74,
+   "start": 30.14,
+   "end": 30.16,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 34.72,
-     "end": 34.74
+     "start": 30.14,
+     "end": 30.16
     }
    ]
   },
   {
    "text": "المعرفة،",
-   "start": 34.74,
-   "end": 35.42,
+   "start": 30.16,
+   "end": 30.78,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 34.74,
-     "end": 34.78
+     "start": 30.16,
+     "end": 30.18
     },
     {
      "text": "ل",
-     "start": 34.78,
-     "end": 34.86
+     "start": 30.18,
+     "end": 30.26
     },
     {
      "text": "م",
-     "start": 34.86,
-     "end": 34.94
+     "start": 30.26,
+     "end": 30.34
     },
     {
      "text": "ع",
-     "start": 34.94,
-     "end": 35.04
+     "start": 30.34,
+     "end": 30.44
     },
     {
      "text": "ر",
-     "start": 35.04,
-     "end": 35.2
+     "start": 30.44,
+     "end": 30.58
     },
     {
      "text": "ف",
-     "start": 35.2,
-     "end": 35.24
+     "start": 30.58,
+     "end": 30.62
     },
     {
      "text": "ة",
-     "start": 35.4,
-     "end": 35.42
+     "start": 30.76,
+     "end": 30.78
     },
     {
      "text": "،",
-     "start": 35.42,
-     "end": 35.42
+     "start": 30.78,
+     "end": 30.78
     }
    ]
   },
   {
    "text": " ",
-   "start": 35.42,
-   "end": 35.72,
+   "start": 30.78,
+   "end": 31.04,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 35.42,
-     "end": 35.72
+     "start": 30.78,
+     "end": 31.04
     }
    ]
   },
   {
    "text": "تمر",
-   "start": 35.72,
-   "end": 36.1,
+   "start": 31.04,
+   "end": 31.4,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 35.72,
-     "end": 35.84
+     "start": 31.04,
+     "end": 31.14
     },
     {
      "text": "م",
-     "start": 35.84,
-     "end": 36.0
+     "start": 31.16,
+     "end": 31.3
     },
     {
      "text": "ر",
-     "start": 36.0,
-     "end": 36.1
+     "start": 31.3,
+     "end": 31.4
     }
    ]
   },
   {
    "text": " ",
-   "start": 36.1,
-   "end": 36.14,
+   "start": 31.4,
+   "end": 31.44,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 36.1,
-     "end": 36.14
+     "start": 31.4,
+     "end": 31.44
     }
    ]
   },
   {
    "text": "بالتجربة،",
-   "start": 36.14,
-   "end": 36.96,
+   "start": 31.44,
+   "end": 32.18,
    "type": "word",
-   "logprob": 0.0,
+   "logprob": -0.01,
    "characters": [
     {
      "text": "ب",
-     "start": 36.14,
-     "end": 36.2
+     "start": 31.44,
+     "end": 31.48
     },
     {
      "text": "ا",
-     "start": 36.2,
-     "end": 36.28
+     "start": 31.48,
+     "end": 31.56
     },
     {
      "text": "ل",
-     "start": 36.28,
-     "end": 36.38
+     "start": 31.56,
+     "end": 31.64
     },
     {
      "text": "ت",
-     "start": 36.38,
-     "end": 36.56
+     "start": 31.66,
+     "end": 31.82
     },
     {
      "text": "ج",
-     "start": 36.56,
-     "end": 36.66
+     "start": 31.82,
+     "end": 31.9
     },
     {
      "text": "ر",
-     "start": 36.66,
-     "end": 36.78
+     "start": 31.9,
+     "end": 32.02
     },
     {
      "text": "ب",
-     "start": 36.78,
-     "end": 36.88
+     "start": 32.02,
+     "end": 32.1
     },
     {
      "text": "ة",
-     "start": 36.94,
-     "end": 36.96
+     "start": 32.159,
+     "end": 32.18
     },
     {
      "text": "،",
-     "start": 36.96,
-     "end": 36.96
+     "start": 32.18,
+     "end": 32.18
     }
    ]
   },
   {
    "text": " ",
-   "start": 36.96,
-   "end": 37.18,
+   "start": 32.18,
+   "end": 32.36,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 36.96,
-     "end": 37.18
+     "start": 32.18,
+     "end": 32.36
     }
    ]
   },
   {
    "text": "وتنتهي",
-   "start": 37.18,
-   "end": 37.9,
+   "start": 32.36,
+   "end": 33.02,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "و",
-     "start": 37.18,
-     "end": 37.32
+     "start": 32.36,
+     "end": 32.5
     },
     {
      "text": "ت",
-     "start": 37.32,
-     "end": 37.46
+     "start": 32.5,
+     "end": 32.64
     },
     {
      "text": "ن",
-     "start": 37.46,
-     "end": 37.6
+     "start": 32.64,
+     "end": 32.74
     },
     {
      "text": "ت",
-     "start": 37.6,
-     "end": 37.72
+     "start": 32.74,
+     "end": 32.86
     },
     {
      "text": "ه",
-     "start": 37.72,
-     "end": 37.8
+     "start": 32.88,
+     "end": 32.94
     },
     {
      "text": "ي",
-     "start": 37.8,
-     "end": 37.9
+     "start": 32.94,
+     "end": 33.02
     }
    ]
   },
   {
    "text": " ",
-   "start": 37.9,
-   "end": 37.94,
+   "start": 33.02,
+   "end": 33.06,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 37.9,
-     "end": 37.94
+     "start": 33.02,
+     "end": 33.06
     }
    ]
   },
   {
    "text": "بالخبرة",
-   "start": 37.94,
-   "end": 38.48,
+   "start": 33.06,
+   "end": 33.54,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ب",
-     "start": 37.94,
-     "end": 37.98
+     "start": 33.06,
+     "end": 33.1
     },
     {
      "text": "ا",
-     "start": 37.98,
-     "end": 38.04
+     "start": 33.1,
+     "end": 33.16
     },
     {
      "text": "ل",
-     "start": 38.04,
-     "end": 38.14
+     "start": 33.16,
+     "end": 33.26
     },
     {
      "text": "خ",
-     "start": 38.14,
-     "end": 38.26
+     "start": 33.26,
+     "end": 33.36
     },
     {
      "text": "ب",
-     "start": 38.26,
-     "end": 38.34
+     "start": 33.36,
+     "end": 33.44
     },
     {
      "text": "ر",
-     "start": 38.34,
-     "end": 38.4
+     "start": 33.44,
+     "end": 33.48
     },
     {
      "text": "ة",
-     "start": 38.4,
-     "end": 38.48
+     "start": 33.48,
+     "end": 33.54
     }
    ]
   },
   {
    "text": " ",
-   "start": 38.48,
-   "end": 38.54,
+   "start": 33.54,
+   "end": 33.6,
    "type": "spacing",
    "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 38.48,
-     "end": 38.54
+     "start": 33.54,
+     "end": 33.6
     }
    ]
   },
   {
    "text": "والإنجاز.",
-   "start": 38.54,
-   "end": 39.32,
+   "start": 33.6,
+   "end": 34.34,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "و",
-     "start": 38.54,
-     "end": 38.58
+     "start": 33.6,
+     "end": 33.64
     },
     {
      "text": "ا",
-     "start": 38.58,
-     "end": 38.66
+     "start": 33.64,
+     "end": 33.72
     },
     {
      "text": "ل",
-     "start": 38.66,
-     "end": 38.74
+     "start": 33.72,
+     "end": 33.8
     },
     {
      "text": "إ",
-     "start": 38.74,
-     "end": 38.86
+     "start": 33.82,
+     "end": 33.9
     },
     {
      "text": "ن",
-     "start": 38.86,
-     "end": 38.96
+     "start": 33.9,
+     "end": 34.0
     },
     {
      "text": "ج",
-     "start": 38.96,
-     "end": 39.04
+     "start": 34.0,
+     "end": 34.08
     },
     {
      "text": "ا",
-     "start": 39.04,
-     "end": 39.28
+     "start": 34.08,
+     "end": 34.28
     },
     {
      "text": "ز",
-     "start": 39.28,
-     "end": 39.32
+     "start": 34.28,
+     "end": 34.34
     },
     {
      "text": ".",
-     "start": 39.32,
-     "end": 39.32
+     "start": 34.34,
+     "end": 34.34
     }
    ]
   },
   {
    "text": " ",
-   "start": 39.32,
-   "end": 40.14,
+   "start": 34.34,
+   "end": 34.82,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 39.32,
-     "end": 40.14
+     "start": 34.34,
+     "end": 34.82
     }
    ]
   },
   {
    "text": "من",
-   "start": 40.14,
-   "end": 40.24,
+   "start": 34.82,
+   "end": 34.92,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 40.14,
-     "end": 40.22
+     "start": 34.82,
+     "end": 34.88
     },
     {
      "text": "ن",
-     "start": 40.22,
-     "end": 40.24
+     "start": 34.88,
+     "end": 34.92
     }
    ]
   },
   {
    "text": " ",
-   "start": 40.24,
-   "end": 40.3,
+   "start": 34.92,
+   "end": 34.96,
    "type": "spacing",
-   "logprob": -0.01,
+   "logprob": -0.03,
    "characters": [
     {
      "text": " ",
-     "start": 40.24,
-     "end": 40.3
+     "start": 34.92,
+     "end": 34.96
     }
    ]
   },
   {
    "text": "التكنولوجيا",
-   "start": 40.3,
-   "end": 41.42,
+   "start": 34.96,
+   "end": 35.98,
    "type": "word",
-   "logprob": 0.0,
+   "logprob": -0.01,
    "characters": [
     {
      "text": "ا",
-     "start": 40.3,
-     "end": 40.36
+     "start": 34.96,
+     "end": 35.02
     },
     {
      "text": "ل",
-     "start": 40.36,
-     "end": 40.44
+     "start": 35.02,
+     "end": 35.1
     },
     {
      "text": "ت",
-     "start": 40.44,
-     "end": 40.56
+     "start": 35.1,
+     "end": 35.22
     },
     {
      "text": "ك",
-     "start": 40.56,
-     "end": 40.64
+     "start": 35.22,
+     "end": 35.28
     },
     {
      "text": "ن",
-     "start": 40.64,
-     "end": 40.7
+     "start": 35.28,
+     "end": 35.34
     },
     {
      "text": "و",
-     "start": 40.7,
-     "end": 40.78
+     "start": 35.34,
+     "end": 35.4
     },
     {
      "text": "ل",
-     "start": 40.78,
-     "end": 40.86
+     "start": 35.4,
+     "end": 35.48
     },
     {
      "text": "و",
-     "start": 40.88,
-     "end": 41.08
+     "start": 35.5,
+     "end": 35.68
     },
     {
      "text": "ج",
-     "start": 41.08,
-     "end": 41.18
+     "start": 35.68,
+     "end": 35.76
     },
     {
      "text": "ي",
-     "start": 41.18,
-     "end": 41.28
+     "start": 35.76,
+     "end": 35.86
     },
     {
      "text": "ا",
-     "start": 41.28,
-     "end": 41.42
+     "start": 35.86,
+     "end": 35.98
     }
    ]
   },
   {
    "text": " ",
-   "start": 41.42,
-   "end": 41.48,
+   "start": 35.98,
+   "end": 36.04,
    "type": "spacing",
-   "logprob": -0.08,
+   "logprob": -0.09,
    "characters": [
     {
      "text": " ",
-     "start": 41.42,
-     "end": 41.48
+     "start": 35.98,
+     "end": 36.04
     }
    ]
   },
   {
    "text": "والأمن",
-   "start": 41.48,
-   "end": 41.84,
+   "start": 36.04,
+   "end": 36.36,
    "type": "word",
-   "logprob": -0.05,
+   "logprob": -0.06,
    "characters": [
     {
      "text": "و",
-     "start": 41.48,
-     "end": 41.52
+     "start": 36.04,
+     "end": 36.08
     },
     {
      "text": "ا",
-     "start": 41.52,
-     "end": 41.58
+     "start": 36.08,
+     "end": 36.14
     },
     {
      "text": "ل",
-     "start": 41.58,
-     "end": 41.64
+     "start": 36.14,
+     "end": 36.2
     },
     {
      "text": "أ",
-     "start": 41.66,
-     "end": 41.74
+     "start": 36.2,
+     "end": 36.28
     },
     {
      "text": "م",
-     "start": 41.74,
-     "end": 41.82
+     "start": 36.28,
+     "end": 36.34
     },
     {
      "text": "ن",
-     "start": 41.82,
-     "end": 41.84
+     "start": 36.34,
+     "end": 36.36
     }
    ]
   },
   {
    "text": " ",
-   "start": 41.84,
-   "end": 41.88,
+   "start": 36.36,
+   "end": 36.4,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 41.84,
-     "end": 41.88
+     "start": 36.36,
+     "end": 36.4
     }
    ]
   },
   {
    "text": "السيبراني",
-   "start": 41.88,
-   "end": 42.78,
+   "start": 36.4,
+   "end": 37.2,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 41.88,
-     "end": 41.94
+     "start": 36.4,
+     "end": 36.46
     },
     {
      "text": "ل",
-     "start": 41.94,
-     "end": 42.02
+     "start": 36.46,
+     "end": 36.54
     },
     {
      "text": "س",
-     "start": 42.04,
-     "end": 42.08
+     "start": 36.54,
+     "end": 36.6
     },
     {
      "text": "ي",
-     "start": 42.08,
-     "end": 42.16
+     "start": 36.6,
+     "end": 36.66
     },
     {
      "text": "ب",
-     "start": 42.16,
-     "end": 42.24
+     "start": 36.66,
+     "end": 36.72
     },
     {
      "text": "ر",
-     "start": 42.26,
-     "end": 42.34
+     "start": 36.74,
+     "end": 36.82
     },
     {
      "text": "ا",
-     "start": 42.34,
-     "end": 42.52
+     "start": 36.82,
+     "end": 36.98
     },
     {
      "text": "ن",
-     "start": 42.52,
-     "end": 42.62
+     "start": 36.98,
+     "end": 37.02
     },
     {
      "text": "ي",
-     "start": 42.62,
-     "end": 42.78
+     "start": 37.06,
+     "end": 37.2
     }
    ]
   },
   {
    "text": " ",
-   "start": 42.78,
-   "end": 42.84,
+   "start": 37.2,
+   "end": 37.26,
    "type": "spacing",
-   "logprob": -0.06,
+   "logprob": -0.04,
    "characters": [
     {
      "text": " ",
-     "start": 42.78,
-     "end": 42.84
+     "start": 37.2,
+     "end": 37.26
     }
    ]
   },
   {
    "text": "للأعمال",
-   "start": 42.84,
-   "end": 43.66,
+   "start": 37.26,
+   "end": 38.02,
    "type": "word",
    "logprob": -0.02,
    "characters": [
     {
      "text": "ل",
-     "start": 42.84,
-     "end": 42.88
+     "start": 37.26,
+     "end": 37.32
     },
     {
      "text": "ل",
-     "start": 42.96,
-     "end": 43.04
+     "start": 37.32,
+     "end": 37.46
     },
     {
      "text": "أ",
-     "start": 43.04,
-     "end": 43.16
+     "start": 37.46,
+     "end": 37.56
     },
     {
      "text": "ع",
-     "start": 43.16,
-     "end": 43.26
+     "start": 37.58,
+     "end": 37.66
     },
     {
      "text": "م",
-     "start": 43.26,
-     "end": 43.38
+     "start": 37.66,
+     "end": 37.76
     },
     {
      "text": "ا",
-     "start": 43.38,
-     "end": 43.62
+     "start": 37.76,
+     "end": 37.98
     },
     {
      "text": "ل",
-     "start": 43.62,
-     "end": 43.66
+     "start": 37.98,
+     "end": 38.02
     }
    ]
   },
   {
    "text": " ",
-   "start": 43.66,
-   "end": 43.72,
+   "start": 38.02,
+   "end": 38.06,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 43.66,
-     "end": 43.72
+     "start": 38.02,
+     "end": 38.06
     }
    ]
   },
   {
    "text": "والإدارة",
-   "start": 43.72,
-   "end": 44.68,
+   "start": 38.06,
+   "end": 38.94,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "و",
-     "start": 43.72,
-     "end": 43.76
+     "start": 38.06,
+     "end": 38.1
     },
     {
      "text": "ا",
-     "start": 43.76,
-     "end": 43.82
+     "start": 38.1,
+     "end": 38.16
     },
     {
      "text": "ل",
-     "start": 43.82,
-     "end": 43.92
+     "start": 38.16,
+     "end": 38.24
     },
     {
      "text": "إ",
-     "start": 43.92,
-     "end": 44.06
+     "start": 38.24,
+     "end": 38.38
     },
     {
      "text": "د",
-     "start": 44.06,
-     "end": 44.14
+     "start": 38.38,
+     "end": 38.46
     },
     {
      "text": "ا",
-     "start": 44.16,
-     "end": 44.3
+     "start": 38.46,
+     "end": 38.6
     },
     {
      "text": "ر",
-     "start": 44.3,
-     "end": 44.32
+     "start": 38.6,
+     "end": 38.62
     },
     {
      "text": "ة",
-     "start": 44.48,
-     "end": 44.68
+     "start": 38.76,
+     "end": 38.94
     }
    ]
   },
   {
    "text": " ",
-   "start": 44.68,
-   "end": 44.74,
+   "start": 38.94,
+   "end": 39.0,
    "type": "spacing",
-   "logprob": -0.08,
+   "logprob": -0.04,
    "characters": [
     {
      "text": " ",
-     "start": 44.68,
-     "end": 44.74
+     "start": 38.94,
+     "end": 39.0
     }
    ]
   },
   {
    "text": "وحتى",
-   "start": 44.74,
-   "end": 45.22,
+   "start": 39.0,
+   "end": 39.44,
    "type": "word",
-   "logprob": -0.08,
+   "logprob": -0.04,
    "characters": [
     {
      "text": "و",
-     "start": 44.74,
-     "end": 44.92
+     "start": 39.0,
+     "end": 39.18
     },
     {
      "text": "ح",
-     "start": 44.92,
-     "end": 45.08
+     "start": 39.18,
+     "end": 39.3
     },
     {
      "text": "ت",
-     "start": 45.08,
-     "end": 45.16
+     "start": 39.3,
+     "end": 39.38
     },
     {
      "text": "ى",
-     "start": 45.16,
-     "end": 45.22
+     "start": 39.38,
+     "end": 39.44
     }
    ]
   },
   {
    "text": " ",
-   "start": 45.22,
-   "end": 45.26,
+   "start": 39.44,
+   "end": 39.44,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 45.22,
-     "end": 45.26
+     "start": 39.44,
+     "end": 39.44
     }
    ]
   },
   {
    "text": "التسويق،",
-   "start": 45.28,
-   "end": 45.88,
+   "start": 39.44,
+   "end": 40.02,
    "type": "word",
    "logprob": -0.02,
    "characters": [
     {
      "text": "ا",
-     "start": 45.28,
-     "end": 45.28
+     "start": 39.44,
+     "end": 39.5
     },
     {
      "text": "ل",
-     "start": 45.28,
-     "end": 45.36
+     "start": 39.5,
+     "end": 39.56
     },
     {
      "text": "ت",
-     "start": 45.38,
-     "end": 45.54
+     "start": 39.56,
+     "end": 39.72
     },
     {
      "text": "س",
-     "start": 45.54,
-     "end": 45.6
+     "start": 39.72,
+     "end": 39.8
     },
     {
      "text": "و",
-     "start": 45.6,
-     "end": 45.66
+     "start": 39.8,
+     "end": 39.86
     },
     {
      "text": "ي",
-     "start": 45.66,
-     "end": 45.84
+     "start": 39.86,
+     "end": 40.0
     },
     {
      "text": "ق",
-     "start": 45.84,
-     "end": 45.88
+     "start": 40.0,
+     "end": 40.02
     },
     {
      "text": "،",
-     "start": 45.88,
-     "end": 45.88
+     "start": 40.02,
+     "end": 40.02
     }
    ]
   },
   {
    "text": " ",
-   "start": 45.88,
-   "end": 46.4,
+   "start": 40.02,
+   "end": 40.42,
    "type": "spacing",
-   "logprob": -0.2,
+   "logprob": -0.36,
    "characters": [
     {
      "text": " ",
-     "start": 45.88,
-     "end": 46.4
+     "start": 40.02,
+     "end": 40.42
     }
    ]
   },
   {
    "text": "بنجمع",
-   "start": 46.4,
-   "end": 46.94,
+   "start": 40.42,
+   "end": 40.92,
    "type": "word",
-   "logprob": -0.08,
+   "logprob": -0.14,
    "characters": [
     {
      "text": "ب",
-     "start": 46.4,
-     "end": 46.5
+     "start": 40.42,
+     "end": 40.5
     },
     {
      "text": "ن",
-     "start": 46.5,
-     "end": 46.68
+     "start": 40.5,
+     "end": 40.68
     },
     {
      "text": "ج",
-     "start": 46.68,
-     "end": 46.76
+     "start": 40.68,
+     "end": 40.76
     },
     {
      "text": "م",
-     "start": 46.76,
-     "end": 46.88
+     "start": 40.76,
+     "end": 40.86
     },
     {
      "text": "ع",
-     "start": 46.88,
-     "end": 46.94
+     "start": 40.86,
+     "end": 40.92
     }
    ]
   },
   {
    "text": " ",
-   "start": 46.94,
-   "end": 46.98,
+   "start": 40.92,
+   "end": 40.96,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 46.94,
-     "end": 46.98
+     "start": 40.92,
+     "end": 40.96
     }
    ]
   },
   {
    "text": "أهل",
-   "start": 47.04,
-   "end": 47.26,
+   "start": 41.0,
+   "end": 41.2,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "أ",
-     "start": 47.04,
-     "end": 47.12
+     "start": 41.0,
+     "end": 41.06
     },
     {
      "text": "ه",
-     "start": 47.12,
-     "end": 47.18
+     "start": 41.06,
+     "end": 41.12
     },
     {
      "text": "ل",
-     "start": 47.18,
-     "end": 47.26
+     "start": 41.12,
+     "end": 41.2
     }
    ]
   },
   {
    "text": " ",
-   "start": 47.26,
-   "end": 47.28,
+   "start": 41.2,
+   "end": 41.22,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 47.26,
-     "end": 47.28
+     "start": 41.2,
+     "end": 41.22
     }
    ]
   },
   {
    "text": "المعرفة",
-   "start": 47.28,
-   "end": 47.86,
+   "start": 41.22,
+   "end": 41.76,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ا",
-     "start": 47.28,
-     "end": 47.32
+     "start": 41.22,
+     "end": 41.26
     },
     {
      "text": "ل",
-     "start": 47.32,
-     "end": 47.4
+     "start": 41.26,
+     "end": 41.32
     },
     {
      "text": "م",
-     "start": 47.4,
-     "end": 47.48
+     "start": 41.32,
+     "end": 41.4
     },
     {
      "text": "ع",
-     "start": 47.48,
-     "end": 47.58
+     "start": 41.4,
+     "end": 41.5
     },
     {
      "text": "ر",
-     "start": 47.58,
-     "end": 47.72
+     "start": 41.5,
+     "end": 41.62
     },
     {
      "text": "ف",
-     "start": 47.72,
-     "end": 47.8
+     "start": 41.62,
+     "end": 41.7
     },
     {
      "text": "ة",
-     "start": 47.8,
-     "end": 47.86
+     "start": 41.7,
+     "end": 41.76
     }
    ]
   },
   {
    "text": " ",
-   "start": 47.86,
-   "end": 47.92,
+   "start": 41.76,
+   "end": 41.8,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 47.86,
-     "end": 47.92
+     "start": 41.76,
+     "end": 41.8
     }
    ]
   },
   {
    "text": "والخبرة",
-   "start": 47.92,
-   "end": 48.5,
+   "start": 41.8,
+   "end": 42.56,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "و",
-     "start": 47.92,
-     "end": 47.96
+     "start": 41.8,
+     "end": 41.84
     },
     {
      "text": "ا",
-     "start": 47.96,
-     "end": 48.02
+     "start": 41.84,
+     "end": 41.9
     },
     {
      "text": "ل",
-     "start": 48.02,
-     "end": 48.12
+     "start": 41.9,
+     "end": 41.98
     },
     {
      "text": "خ",
-     "start": 48.12,
-     "end": 48.24
+     "start": 41.98,
+     "end": 42.1
     },
     {
      "text": "ب",
-     "start": 48.24,
-     "end": 48.34
+     "start": 42.1,
+     "end": 42.18
     },
     {
      "text": "ر",
-     "start": 48.34,
-     "end": 48.4
+     "start": 42.18,
+     "end": 42.24
     },
     {
      "text": "ة",
-     "start": 48.4,
-     "end": 48.5
+     "start": 42.3,
+     "end": 42.56
     }
    ]
   },
   {
    "text": " ",
-   "start": 48.5,
-   "end": 48.82,
+   "start": 42.56,
+   "end": 42.62,
    "type": "spacing",
-   "logprob": -0.48,
+   "logprob": -0.13,
    "characters": [
     {
      "text": " ",
-     "start": 48.5,
-     "end": 48.82
+     "start": 42.56,
+     "end": 42.62
     }
    ]
   },
   {
    "text": "وبنحول",
-   "start": 48.82,
-   "end": 49.54,
+   "start": 42.62,
+   "end": 43.28,
    "type": "word",
-   "logprob": -0.16,
+   "logprob": -0.05,
    "characters": [
     {
      "text": "و",
-     "start": 48.82,
-     "end": 48.9
+     "start": 42.62,
+     "end": 42.7
     },
     {
      "text": "ب",
-     "start": 48.92,
-     "end": 49.0
+     "start": 42.7,
+     "end": 42.78
     },
     {
      "text": "ن",
-     "start": 49.0,
-     "end": 49.12
+     "start": 42.78,
+     "end": 42.88
     },
     {
      "text": "ح",
-     "start": 49.12,
-     "end": 49.36
+     "start": 42.88,
+     "end": 43.1
     },
     {
      "text": "و",
-     "start": 49.36,
-     "end": 49.38
+     "start": 43.1,
+     "end": 43.24
     },
     {
      "text": "ل",
-     "start": 49.5,
-     "end": 49.54
+     "start": 43.24,
+     "end": 43.28
     }
    ]
   },
   {
    "text": " ",
-   "start": 49.54,
-   "end": 49.62,
+   "start": 43.28,
+   "end": 43.34,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 49.54,
-     "end": 49.62
+     "start": 43.28,
+     "end": 43.34
     }
    ]
   },
   {
    "text": "خبراتهم",
-   "start": 49.62,
-   "end": 50.58,
+   "start": 43.34,
+   "end": 44.22,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "خ",
-     "start": 49.62,
-     "end": 49.74
+     "start": 43.34,
+     "end": 43.46
     },
     {
      "text": "ب",
-     "start": 49.74,
-     "end": 49.82
+     "start": 43.46,
+     "end": 43.54
     },
     {
      "text": "ر",
-     "start": 49.82,
-     "end": 49.9
+     "start": 43.54,
+     "end": 43.6
     },
     {
      "text": "ا",
-     "start": 49.9,
-     "end": 50.06
+     "start": 43.64,
+     "end": 43.76
     },
     {
      "text": "ت",
-     "start": 50.08,
-     "end": 50.14
+     "start": 43.76,
+     "end": 43.82
     },
     {
      "text": "ه",
-     "start": 50.14,
-     "end": 50.32
+     "start": 43.82,
+     "end": 43.98
     },
     {
      "text": "م",
-     "start": 50.32,
-     "end": 50.58
+     "start": 43.98,
+     "end": 44.22
     }
    ]
   },
   {
    "text": " ",
-   "start": 50.58,
-   "end": 50.66,
+   "start": 44.22,
+   "end": 44.3,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 50.58,
-     "end": 50.66
+     "start": 44.22,
+     "end": 44.3
     }
    ]
   },
   {
    "text": "لمسارات",
-   "start": 50.66,
-   "end": 51.28,
+   "start": 44.3,
+   "end": 44.84,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ل",
-     "start": 50.66,
-     "end": 50.76
+     "start": 44.3,
+     "end": 44.38
     },
     {
      "text": "م",
-     "start": 50.76,
-     "end": 50.9
+     "start": 44.38,
+     "end": 44.52
     },
     {
      "text": "س",
-     "start": 50.9,
-     "end": 50.98
+     "start": 44.52,
+     "end": 44.6
     },
     {
      "text": "ا",
-     "start": 50.98,
-     "end": 51.04
+     "start": 44.6,
+     "end": 44.64
     },
     {
      "text": "ر",
-     "start": 51.04,
-     "end": 51.1
+     "start": 44.66,
+     "end": 44.7
     },
     {
      "text": "ا",
-     "start": 51.12,
-     "end": 51.24
+     "start": 44.7,
+     "end": 44.82
     },
     {
      "text": "ت",
-     "start": 51.24,
-     "end": 51.28
+     "start": 44.82,
+     "end": 44.84
     }
    ]
   },
   {
    "text": " ",
-   "start": 51.28,
-   "end": 51.34,
+   "start": 44.84,
+   "end": 44.9,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 51.28,
-     "end": 51.34
+     "start": 44.84,
+     "end": 44.9
     }
    ]
   },
   {
    "text": "تعليمية",
-   "start": 51.34,
-   "end": 52.08,
+   "start": 44.9,
+   "end": 45.58,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 51.34,
-     "end": 51.42
+     "start": 44.9,
+     "end": 45.0
     },
     {
      "text": "ع",
-     "start": 51.44,
-     "end": 51.52
+     "start": 45.0,
+     "end": 45.06
     },
     {
      "text": "ل",
-     "start": 51.52,
-     "end": 51.56
+     "start": 45.06,
+     "end": 45.12
     },
     {
      "text": "ي",
-     "start": 51.58,
-     "end": 51.68
+     "start": 45.12,
+     "end": 45.2
     },
     {
      "text": "م",
-     "start": 51.68,
-     "end": 51.78
+     "start": 45.2,
+     "end": 45.3
     },
     {
      "text": "ي",
-     "start": 51.88,
-     "end": 51.92
+     "start": 45.4,
+     "end": 45.42
     },
     {
      "text": "ة",
-     "start": 52.06,
-     "end": 52.08
+     "start": 45.56,
+     "end": 45.58
     }
    ]
   },
   {
    "text": " ",
-   "start": 52.08,
-   "end": 52.52,
+   "start": 45.58,
+   "end": 45.96,
    "type": "spacing",
    "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 52.08,
-     "end": 52.52
+     "start": 45.58,
+     "end": 45.96
     }
    ]
   },
   {
    "text": "إلها",
-   "start": 52.52,
-   "end": 52.78,
+   "start": 45.96,
+   "end": 46.2,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "إ",
-     "start": 52.52,
-     "end": 52.6
+     "start": 45.96,
+     "end": 46.04
     },
     {
      "text": "ل",
-     "start": 52.6,
-     "end": 52.68
+     "start": 46.04,
+     "end": 46.12
     },
     {
      "text": "ه",
-     "start": 52.68,
-     "end": 52.74
+     "start": 46.12,
+     "end": 46.16
     },
     {
      "text": "ا",
-     "start": 52.74,
-     "end": 52.78
+     "start": 46.16,
+     "end": 46.2
     }
    ]
   },
   {
    "text": " ",
-   "start": 52.78,
-   "end": 52.84,
+   "start": 46.2,
+   "end": 46.26,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 52.78,
-     "end": 52.84
+     "start": 46.2,
+     "end": 46.26
     }
    ]
   },
   {
    "text": "معنى.",
-   "start": 52.84,
-   "end": 53.16,
+   "start": 46.26,
+   "end": 46.56,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 52.84,
-     "end": 52.92
+     "start": 46.26,
+     "end": 46.36
     },
     {
      "text": "ع",
-     "start": 52.92,
-     "end": 53.02
+     "start": 46.36,
+     "end": 46.44
     },
     {
      "text": "ن",
-     "start": 53.02,
-     "end": 53.06
+     "start": 46.44,
+     "end": 46.46
     },
     {
      "text": "ى",
-     "start": 53.06,
-     "end": 53.16
+     "start": 46.46,
+     "end": 46.56
     },
     {
      "text": ".",
-     "start": 53.16,
-     "end": 53.16
+     "start": 46.56,
+     "end": 46.56
     }
    ]
   },
   {
    "text": " ",
-   "start": 53.16,
-   "end": 53.68,
+   "start": 46.56,
+   "end": 46.92,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 53.16,
-     "end": 53.68
+     "start": 46.56,
+     "end": 46.92
     }
    ]
   },
   {
    "text": "إيوان",
-   "start": 53.68,
-   "end": 54.34,
+   "start": 46.92,
+   "end": 47.52,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "إ",
-     "start": 53.68,
-     "end": 53.74
+     "start": 46.92,
+     "end": 46.98
     },
     {
      "text": "ي",
-     "start": 53.74,
-     "end": 53.82
+     "start": 46.98,
+     "end": 47.06
     },
     {
      "text": "و",
-     "start": 53.82,
-     "end": 53.9
+     "start": 47.06,
+     "end": 47.14
     },
     {
      "text": "ا",
-     "start": 53.92,
-     "end": 54.18
+     "start": 47.14,
+     "end": 47.38
     },
     {
      "text": "ن",
-     "start": 54.18,
-     "end": 54.34
+     "start": 47.38,
+     "end": 47.52
     }
    ]
   },
   {
    "text": " ",
-   "start": 54.34,
-   "end": 54.4,
+   "start": 47.52,
+   "end": 47.58,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 54.34,
-     "end": 54.4
+     "start": 47.52,
+     "end": 47.58
     }
    ]
   },
   {
    "text": "مش",
-   "start": 54.4,
-   "end": 54.56,
+   "start": 47.58,
+   "end": 47.74,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "م",
-     "start": 54.4,
-     "end": 54.5
+     "start": 47.58,
+     "end": 47.7
     },
     {
      "text": "ش",
-     "start": 54.52,
-     "end": 54.56
+     "start": 47.7,
+     "end": 47.74
     }
    ]
   },
   {
    "text": " ",
-   "start": 54.56,
-   "end": 54.6,
+   "start": 47.74,
+   "end": 47.78,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 54.56,
-     "end": 54.6
+     "start": 47.74,
+     "end": 47.78
     }
    ]
   },
   {
    "text": "بس",
-   "start": 54.62,
-   "end": 54.78,
+   "start": 47.78,
+   "end": 47.94,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ب",
-     "start": 54.62,
-     "end": 54.72
+     "start": 47.78,
+     "end": 47.88
     },
     {
      "text": "س",
-     "start": 54.72,
-     "end": 54.78
+     "start": 47.88,
+     "end": 47.94
     }
    ]
   },
   {
    "text": " ",
-   "start": 54.78,
-   "end": 54.82,
+   "start": 47.94,
+   "end": 47.98,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 54.78,
-     "end": 54.82
+     "start": 47.94,
+     "end": 47.98
     }
    ]
   },
   {
    "text": "شو",
-   "start": 54.82,
-   "end": 54.92,
+   "start": 47.98,
+   "end": 48.06,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ش",
-     "start": 54.82,
-     "end": 54.86
+     "start": 47.98,
+     "end": 48.02
     },
     {
      "text": "و",
-     "start": 54.86,
-     "end": 54.92
+     "start": 48.02,
+     "end": 48.06
     }
    ]
   },
   {
    "text": " ",
-   "start": 54.92,
-   "end": 54.94,
+   "start": 48.06,
+   "end": 48.08,
    "type": "spacing",
-   "logprob": 0.0,
+   "logprob": -0.01,
    "characters": [
     {
      "text": " ",
-     "start": 54.92,
-     "end": 54.94
+     "start": 48.06,
+     "end": 48.08
     }
    ]
   },
   {
    "text": "بتتعلم،",
-   "start": 54.94,
-   "end": 55.54,
+   "start": 48.08,
+   "end": 48.66,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ب",
-     "start": 54.94,
-     "end": 55.02
+     "start": 48.08,
+     "end": 48.14
     },
     {
      "text": "ت",
-     "start": 55.02,
-     "end": 55.12
+     "start": 48.14,
+     "end": 48.24
     },
     {
      "text": "ت",
-     "start": 55.12,
-     "end": 55.22
+     "start": 48.24,
+     "end": 48.32
     },
     {
      "text": "ع",
-     "start": 55.22,
-     "end": 55.32
+     "start": 48.32,
+     "end": 48.46
     },
     {
      "text": "ل",
-     "start": 55.32,
-     "end": 55.5
+     "start": 48.46,
+     "end": 48.6
     },
     {
      "text": "م",
-     "start": 55.5,
-     "end": 55.54
+     "start": 48.6,
+     "end": 48.66
     },
     {
      "text": "،",
-     "start": 55.54,
-     "end": 55.54
+     "start": 48.66,
+     "end": 48.66
     }
    ]
   },
   {
    "text": " ",
-   "start": 55.54,
-   "end": 56.02,
+   "start": 48.66,
+   "end": 49.0,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 55.54,
-     "end": 56.02
+     "start": 48.66,
+     "end": 49.0
     }
    ]
   },
   {
    "text": "إيوان",
-   "start": 56.02,
-   "end": 56.52,
+   "start": 49.0,
+   "end": 49.46,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "إ",
-     "start": 56.02,
-     "end": 56.1
+     "start": 49.0,
+     "end": 49.08
     },
     {
      "text": "ي",
-     "start": 56.1,
-     "end": 56.18
+     "start": 49.08,
+     "end": 49.14
     },
     {
      "text": "و",
-     "start": 56.18,
-     "end": 56.26
+     "start": 49.16,
+     "end": 49.22
     },
     {
      "text": "ا",
-     "start": 56.26,
-     "end": 56.48
+     "start": 49.22,
+     "end": 49.42
     },
     {
      "text": "ن",
-     "start": 56.48,
-     "end": 56.52
+     "start": 49.42,
+     "end": 49.46
     }
    ]
   },
   {
    "text": " ",
-   "start": 56.52,
-   "end": 56.62,
+   "start": 49.46,
+   "end": 49.56,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 56.52,
-     "end": 56.62
+     "start": 49.46,
+     "end": 49.56
     }
    ]
   },
   {
    "text": "شو",
-   "start": 56.62,
-   "end": 56.72,
+   "start": 49.56,
+   "end": 49.64,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ش",
-     "start": 56.62,
-     "end": 56.66
+     "start": 49.56,
+     "end": 49.58
     },
     {
      "text": "و",
-     "start": 56.66,
-     "end": 56.72
+     "start": 49.58,
+     "end": 49.64
     }
    ]
   },
   {
    "text": " ",
-   "start": 56.72,
-   "end": 56.78,
+   "start": 49.64,
+   "end": 49.7,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 56.72,
-     "end": 56.78
+     "start": 49.64,
+     "end": 49.7
     }
    ]
   },
   {
    "text": "بتقدر",
-   "start": 56.78,
-   "end": 57.32,
+   "start": 49.7,
+   "end": 50.2,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ب",
-     "start": 56.78,
-     "end": 56.88
+     "start": 49.7,
+     "end": 49.78
     },
     {
      "text": "ت",
-     "start": 56.88,
-     "end": 56.98
+     "start": 49.78,
+     "end": 49.88
     },
     {
      "text": "ق",
-     "start": 56.98,
-     "end": 57.1
+     "start": 49.9,
+     "end": 50.0
     },
     {
      "text": "د",
-     "start": 57.1,
-     "end": 57.24
+     "start": 50.0,
+     "end": 50.12
     },
     {
      "text": "ر",
-     "start": 57.26,
-     "end": 57.32
+     "start": 50.12,
+     "end": 50.2
     }
    ]
   },
   {
    "text": " ",
-   "start": 57.32,
-   "end": 57.4,
+   "start": 50.2,
+   "end": 50.26,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 57.32,
-     "end": 57.4
+     "start": 50.2,
+     "end": 50.26
     }
    ]
   },
   {
    "text": "تعمل",
-   "start": 57.4,
-   "end": 58.1,
+   "start": 50.26,
+   "end": 50.88,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ت",
-     "start": 57.4,
-     "end": 57.54
+     "start": 50.26,
+     "end": 50.38
     },
     {
      "text": "ع",
-     "start": 57.54,
-     "end": 57.64
+     "start": 50.38,
+     "end": 50.46
     },
     {
      "text": "م",
-     "start": 57.64,
-     "end": 57.82
+     "start": 50.46,
+     "end": 50.64
     },
     {
      "text": "ل",
-     "start": 57.84,
-     "end": 58.1
+     "start": 50.64,
+     "end": 50.88
     }
    ]
   },
   {
    "text": " ",
-   "start": 58.1,
-   "end": 58.16,
+   "start": 50.88,
+   "end": 50.94,
    "type": "spacing",
    "logprob": 0.0,
    "characters": [
     {
      "text": " ",
-     "start": 58.1,
-     "end": 58.16
+     "start": 50.88,
+     "end": 50.94
     }
    ]
   },
   {
    "text": "باللي",
-   "start": 58.16,
-   "end": 58.38,
+   "start": 50.94,
+   "end": 51.14,
    "type": "word",
    "logprob": 0.0,
    "characters": [
     {
      "text": "ب",
-     "start": 58.16,
-     "end": 58.2
+     "start": 50.94,
+     "end": 50.98
     },
     {
      "text": "ا",
-     "start": 58.2,
-     "end": 58.24
+     "start": 50.98,
+     "end": 51.02
     },
     {
      "text": "ل",
-     "start": 58.24,
-     "end": 58.28
+     "start": 51.02,
+     "end": 51.04
     },
     {
      "text": "ل",
-     "start": 58.28,
-     "end": 58.3
+     "start": 51.06,
+     "end": 51.08
     },
     {
      "text": "ي",
-     "start": 58.3,
-     "end": 58.38
+     "start": 51.08,
+     "end": 51.14
     }
    ]
   },
   {
    "text": " ",
-   "start": 58.38,
-   "end": 58.42,
+   "start": 51.14,
+   "end": 51.2,
    "type": "spacing",
-   "logprob": -0.06,
+   "logprob": -0.08,
    "characters": [
     {
      "text": " ",
-     "start": 58.38,
-     "end": 58.42
+     "start": 51.14,
+     "end": 51.2
     }
    ]
   },
   {
    "text": "تعلمته.",
-   "start": 58.42,
-   "end": 58.98,
+   "start": 51.2,
+   "end": 51.68,
    "type": "word",
    "logprob": -0.04,
    "characters": [
     {
      "text": "ت",
-     "start": 58.42,
-     "end": 58.5
+     "start": 51.2,
+     "end": 51.26
     },
     {
      "text": "ع",
-     "start": 58.5,
-     "end": 58.58
+     "start": 51.26,
+     "end": 51.34
     },
     {
      "text": "ل",
-     "start": 58.58,
-     "end": 58.74
+     "start": 51.36,
+     "end": 51.48
     },
     {
      "text": "م",
-     "start": 58.74,
-     "end": 58.84
+     "start": 51.48,
+     "end": 51.56
     },
     {
      "text": "ت",
-     "start": 58.84,
-     "end": 58.9
+     "start": 51.56,
+     "end": 51.64
     },
     {
      "text": "ه",
-     "start": 58.9,
-     "end": 58.98
+     "start": 51.64,
+     "end": 51.68
     },
     {
      "text": ".",
-     "start": 58.98,
-     "end": 58.98
+     "start": 51.68,
+     "end": 51.68
     }
    ]
   }
  ],
- "transcription_id": "oMCzz8sR2yDRpAcr7aZs",
- "audio_duration_secs": 59.184625
+ "transcription_id": "AYlvIHxBlZsFBhGfCQPV",
+ "audio_duration_secs": 51.879375
 }
