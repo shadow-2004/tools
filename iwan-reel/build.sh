@@ -11,9 +11,11 @@ FR="${FRAMES_DIR:-$PWD/frames}"
 mkdir -p "$FR" out && rm -f "$FR"/*.jpg
 
 node render.cjs cues                         # cue + spoken-word times from the animation timeline
-VOICE_MODE="${VOICE_MODE:-dialogue}"          # dialogue (several people) | narrator (one voice)
+VOICE_MODE="${VOICE_MODE:-dialogue}"          # dialogue (several people) | narrator (one voice) | recording (your own voice)
 if [ "$VOICE_MODE" = dialogue ] && [ -d out/voice/lines ]; then
   python3 dialogue.py                        # multi-voice conversation (cached lines, auto dialect check)
+  python3 sync.py
+elif [ "$VOICE_MODE" = recording ]; then        # your own recording: python3 myvoice.py <file> first
   python3 sync.py
 elif [ -f out/voice/alignment.json ]; then
   python3 tighten.py 1.05                    # shorter pauses, dramatic beats, remapped word times
