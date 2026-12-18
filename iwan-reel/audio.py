@@ -443,12 +443,13 @@ import pyloudnorm as pyln
 meter = pyln.Meter(SR)
 
 
-def master(x, lufs=-14.0, ceiling=0.84):
-    """Loudness-normalise, then soft-limit peaks under the ceiling (~ -1.5 dBFS)."""
+def master(x, lufs=-14.0, ceiling=0.74):
+    """Loudness-normalise, then soft-limit peaks under the ceiling (~ -2.6 dBFS, so AAC stays under -1 dBTP)."""
     g = 10 ** ((lufs - meter.integrated_loudness(x.T)) / 20)
     x = x * g
-    k = np.abs(x) > 0.6
-    x[k] = np.sign(x[k]) * (0.6 + (ceiling - 0.6) * np.tanh((np.abs(x[k]) - 0.6) / (ceiling - 0.6)))
+    knee = 0.5
+    k = np.abs(x) > knee
+    x[k] = np.sign(x[k]) * (knee + (ceiling - knee) * np.tanh((np.abs(x[k]) - knee) / (ceiling - knee)))
     tail = int(0.6 * SR)
     x[:, -tail:] *= np.linspace(1, 0, tail) ** 1.5
     return x
